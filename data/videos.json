@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-20T11:05:08.714998+00:00",
+  "updatedAt": "2026-11-27T11:03:57.021655+00:00",
   "source": "rss",
   "channels": [
     {
@@ -135,7 +135,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 0
+      "matchedCount": 1
     },
     {
       "gameId": "wuthering-waves",
@@ -228,13 +228,22 @@
       "matchedCount": 0
     },
     {
+      "gameId": "wuthering-waves",
+      "channel": "UC9X9w9Bf7t5Qa-0yho2lD3w",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 1
+    },
+    {
       "gameId": "zenless-zone-zero",
       "channel": "@ZZZ_KO",
       "ok": true,
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 1
+      "matchedCount": 2
     },
     {
       "gameId": "zenless-zone-zero",
@@ -387,7 +396,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 0
+      "matchedCount": 1
     },
     {
       "gameId": "neverness-to-everness",
@@ -405,7 +414,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 5
+      "matchedCount": 6
     },
     {
       "gameId": "neverness-to-everness",
@@ -415,6 +424,24 @@
       "rssError": null,
       "feedCount": 15,
       "matchedCount": 0
+    },
+    {
+      "gameId": "neverness-to-everness",
+      "channel": "UCle_y2ZMOpiaj2GJvEeP2hA",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 1
+    },
+    {
+      "gameId": "neverness-to-everness",
+      "channel": "UCv4PbJRpghyFoOBvPTXOdQw",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 1
     },
     {
       "gameId": "genshin-impact",
@@ -696,6 +723,15 @@
       "matchedCount": 0
     },
     {
+      "gameId": "genshin-impact",
+      "channel": "UCdKXVbjCz4ZGoDuz3N7S-Gw",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
       "gameId": "arknights-endfield",
       "channel": "UCIf9gYpmmIJV7flBhUhuqYQ",
       "ok": true,
@@ -720,7 +756,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 0
+      "matchedCount": 2
     },
     {
       "gameId": "arknights-endfield",
@@ -759,13 +795,22 @@
       "matchedCount": 0
     },
     {
+      "gameId": "arknights-endfield",
+      "channel": "UCShVdeb9VPrUs-O_Nj2FXNA",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 1
+    },
+    {
       "gameId": "punishing-gray-raven",
       "channel": "UCD3ClCZBZ8VLg_PfYMGOJjA",
       "ok": true,
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 1
+      "matchedCount": 0
     },
     {
       "gameId": "punishing-gray-raven",
@@ -894,6 +939,15 @@
       "matchedCount": 0
     },
     {
+      "gameId": "granblue-versus-rising",
+      "channel": "UCVHie6OneS9mevZgc16_o3Q",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
       "gameId": "granblue-relink",
       "channel": "UCn_aYp-WejEzxkHvD_fYUGQ",
       "ok": true,
@@ -954,7 +1008,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 1
+      "matchedCount": 0
     },
     {
       "gameId": "black-desert-pc",
@@ -995,6 +1049,42 @@
     {
       "gameId": "black-desert-pc",
       "channel": "UCSBP9Ko9so2jZYVyA09oodw",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
+      "gameId": "black-desert-pc",
+      "channel": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 1
+    },
+    {
+      "gameId": "black-desert-pc",
+      "channel": "UCYynGWFMmfYIASLXA6Pys0w",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 2
+    },
+    {
+      "gameId": "black-desert-pc",
+      "channel": "UCpkJNnKvv8snp0zPq2TTUVw",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 1
+    },
+    {
+      "gameId": "black-desert-pc",
+      "channel": "UC_dz1SBI2RTWGs4muFT4LpA",
       "ok": true,
       "via": "rss",
       "rssError": null,
@@ -1355,6 +1445,15 @@
     {
       "gameId": "crystal-of-atlan",
       "channel": "UCko9xxt7pttN32-ejX-JTKQ",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
+      "gameId": "crystal-of-atlan",
+      "channel": "UCHDfjRNfas1wnkEGRxP0X2A",
       "ok": true,
       "via": "rss",
       "rssError": null,
@@ -6757,6 +6856,39 @@
       "characterReleaseBasis": "본편 출시일"
     },
     {
+      "id": "nYJU0gXZ2Ts",
+      "title": "仁王2 Nioh 2 | Katana Skill Customization | PS4PRO",
+      "gameId": "nioh-2",
+      "sourceKind": "creator",
+      "sourceChannel": "UCLoCvEvOg3EubUOuT9GIGog",
+      "channelId": "UCLoCvEvOg3EubUOuT9GIGog",
+      "channelTitle": "Kagerasimaru",
+      "publishedAt": "2021-03-09T21:39:05-08:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT101S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "도의 상·중·하단 자세별 개별 기술",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=nYJU0gXZ2Ts",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "nYJU0gXZ2Ts",
+          "title": "仁王2 Nioh 2 | Katana Skill Customization | PS4PRO",
+          "language": "en"
+        }
+      ],
+      "characterId": "nioh-2:sword",
+      "characterName": "도",
+      "characterKind": "weapon",
+      "characterReleaseDate": "2020-03-12",
+      "characterReleaseOrder": 1,
+      "characterReleaseBasis": "본편 출시일"
+    },
+    {
       "id": "oAzsjjhyhcI",
       "title": "Nioh 2: Adept Lessons - 66 - Sword Guide I",
       "gameId": "nioh-2",
@@ -7170,6 +7302,39 @@
       "characterKind": "weapon",
       "characterReleaseDate": "2020-03-12",
       "characterReleaseOrder": 9,
+      "characterReleaseBasis": "본편 출시일"
+    },
+    {
+      "id": "WBTkLOycIPw",
+      "title": "仁王2 Nioh 2 | Dual Swords Skill Customization | PS4PRO",
+      "gameId": "nioh-2",
+      "sourceKind": "creator",
+      "sourceChannel": "UCLoCvEvOg3EubUOuT9GIGog",
+      "channelId": "UCLoCvEvOg3EubUOuT9GIGog",
+      "channelTitle": "Kagerasimaru",
+      "publishedAt": "2021-03-10T23:15:06-08:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT107S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "이도의 상·중·하단 자세별 개별 기술",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=WBTkLOycIPw",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "WBTkLOycIPw",
+          "title": "仁王2 Nioh 2 | Dual Swords Skill Customization | PS4PRO",
+          "language": "en"
+        }
+      ],
+      "characterId": "nioh-2:dual-swords",
+      "characterName": "이도",
+      "characterKind": "weapon",
+      "characterReleaseDate": "2020-03-12",
+      "characterReleaseOrder": 2,
       "characterReleaseBasis": "본편 출시일"
     },
     {
@@ -17241,6 +17406,39 @@
       "characterReleaseBasis": "본편 출시일"
     },
     {
+      "id": "bec9rCttwNA",
+      "title": "Dhalsim Street Fighter 6 Movelist [18]",
+      "gameId": "street-fighter-6",
+      "sourceKind": "creator",
+      "sourceChannel": "UCqKqqYKSkFJAVnY5fJ2QIFg",
+      "channelId": "UCqKqqYKSkFJAVnY5fJ2QIFg",
+      "channelTitle": "Chikis's LVG",
+      "publishedAt": "2023-08-17T01:40:50-07:00",
+      "language": "en",
+      "type": "커맨드 시연",
+      "gameVerified": true,
+      "duration": "PT388S",
+      "referenceScope": "command-list",
+      "referenceCoverageNote": "달심 커맨드 기술 시연",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=bec9rCttwNA",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "bec9rCttwNA",
+          "title": "Dhalsim Street Fighter 6 Movelist [18]",
+          "language": "en"
+        }
+      ],
+      "characterId": "street-fighter-6:dhalsim",
+      "characterName": "달심",
+      "characterKind": "character",
+      "characterReleaseDate": "2023-06-02",
+      "characterReleaseOrder": 10,
+      "characterReleaseBasis": "본편 출시일"
+    },
+    {
       "id": "SO8WI-Wffxo",
       "title": "스트리트 파이터 6 - 캐릭터 가이드｜디제이(Dee Jay)",
       "gameId": "street-fighter-6",
@@ -18293,6 +18491,39 @@
       "characterReleaseBasis": "본편 출시일"
     },
     {
+      "id": "J0lsoQwFFZ0",
+      "title": "JP Street Fighter 6 Movelist [07]",
+      "gameId": "street-fighter-6",
+      "sourceKind": "creator",
+      "sourceChannel": "UCqKqqYKSkFJAVnY5fJ2QIFg",
+      "channelId": "UCqKqqYKSkFJAVnY5fJ2QIFg",
+      "channelTitle": "Chikis's LVG",
+      "publishedAt": "2023-07-08T04:00:12-07:00",
+      "language": "en",
+      "type": "커맨드 시연",
+      "gameVerified": true,
+      "duration": "PT345S",
+      "referenceScope": "command-list",
+      "referenceCoverageNote": "JP 커맨드 기술 시연",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=J0lsoQwFFZ0",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "J0lsoQwFFZ0",
+          "title": "JP Street Fighter 6 Movelist [07]",
+          "language": "en"
+        }
+      ],
+      "characterId": "street-fighter-6:jp",
+      "characterName": "JP",
+      "characterKind": "character",
+      "characterReleaseDate": "2023-06-02",
+      "characterReleaseOrder": 15,
+      "characterReleaseBasis": "본편 출시일"
+    },
+    {
       "id": "EjWDEOi_veA",
       "title": "Haicma Starveil | Punishing: Gray Raven | Character Ultimates | Finishers | Brief Moveset Showcase",
       "publishedAt": "2026-08-16T21:00:14-07:00",
@@ -18561,6 +18792,39 @@
         {
           "id": "c2U3nex-8C4",
           "title": "Street Fighter 6 Character Guide | Rashid",
+          "language": "en"
+        }
+      ],
+      "characterId": "street-fighter-6:rashid",
+      "characterName": "라시드",
+      "characterKind": "character",
+      "characterReleaseDate": "2023-07-24",
+      "characterReleaseOrder": 19,
+      "characterReleaseBasis": "DLC 캐릭터 추가일"
+    },
+    {
+      "id": "E2xvrWi8Jgg",
+      "title": "Street Fighter 6 - All Rashid Animations (Perfect, Taunts, Special Moves)",
+      "gameId": "street-fighter-6",
+      "sourceKind": "creator",
+      "sourceChannel": "UCK3oHS1T6j-DJ-x-LWv_5mA",
+      "channelId": "UCK3oHS1T6j-DJ-x-LWv_5mA",
+      "channelTitle": "umbra",
+      "publishedAt": "2023-07-24T04:00:21-07:00",
+      "language": "en",
+      "type": "개별 모션",
+      "gameVerified": true,
+      "duration": "PT447S",
+      "referenceScope": "motion-excerpt",
+      "referenceCoverageNote": "라시드의 필살기, 슈퍼 아츠, 크리티컬 아츠 및 일부 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=E2xvrWi8Jgg",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "E2xvrWi8Jgg",
+          "title": "Street Fighter 6 - All Rashid Animations (Perfect, Taunts, Special Moves)",
           "language": "en"
         }
       ],
@@ -19354,6 +19618,39 @@
       "characterKind": "character",
       "characterReleaseDate": "2023-12-14",
       "characterReleaseOrder": 4,
+      "characterReleaseBasis": "라이징 출시 / 공식 DLC 발매일"
+    },
+    {
+      "id": "m17wEitIW4Q",
+      "title": "Granblue Fantasy Versus Rising - Character Discovery - Charlotta - Combo Trial",
+      "gameId": "granblue-versus-rising",
+      "sourceKind": "creator",
+      "sourceChannel": "UCVHie6OneS9mevZgc16_o3Q",
+      "channelId": "UCVHie6OneS9mevZgc16_o3Q",
+      "channelTitle": "saykouFGC",
+      "publishedAt": "2025-02-27T15:00:54-08:00",
+      "language": "fr",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT5830S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "샤를로테 기술 해설과 기본·고급 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=m17wEitIW4Q",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "m17wEitIW4Q",
+          "title": "Granblue Fantasy Versus Rising - Character Discovery - Charlotta - Combo Trial",
+          "language": "fr"
+        }
+      ],
+      "characterId": "granblue-versus-rising:charlotta",
+      "characterName": "Charlotta",
+      "characterKind": "character",
+      "characterReleaseDate": "2023-12-14",
+      "characterReleaseOrder": 6,
       "characterReleaseBasis": "라이징 출시 / 공식 DLC 발매일"
     },
     {
@@ -23095,6 +23392,40 @@
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
     },
     {
+      "id": "hhWUQuTNM80",
+      "title": "The Only UPDATED Aalto Guide You Will Ever Need!",
+      "gameId": "wuthering-waves",
+      "sourceKind": "creator",
+      "sourceChannel": "UC9X9w9Bf7t5Qa-0yho2lD3w",
+      "channelId": "UC9X9w9Bf7t5Qa-0yho2lD3w",
+      "channelTitle": "Sarcii",
+      "publishedAt": "2025-11-28T16:29:00+00:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT706S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "알토의 전투 기술과 공격 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=hhWUQuTNM80",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "hhWUQuTNM80",
+          "title": "The Only UPDATED Aalto Guide You Will Ever Need!",
+          "language": "en"
+        }
+      ],
+      "characterId": "wuthering-waves:aalto",
+      "characterName": "알토",
+      "characterKind": "character",
+      "characterReleaseDate": "2024-05-23",
+      "characterReleaseOrder": 12,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "LdBgtXd1jws",
       "title": "【鳴潮】 秧秧 (ヤンヤン)  全モーション集 【Wuthering Waves】 Yangyang all Moveset animation Gameplay",
       "publishedAt": "",
@@ -23696,6 +24027,39 @@
         {
           "id": "oT1SLN39OiI",
           "title": "Street Fighter 6 Character Guide | M. Bison",
+          "language": "en"
+        }
+      ],
+      "characterId": "street-fighter-6:m-bison",
+      "characterName": "베가",
+      "characterKind": "character",
+      "characterReleaseDate": "2024-06-26",
+      "characterReleaseOrder": 23,
+      "characterReleaseBasis": "DLC 캐릭터 추가일"
+    },
+    {
+      "id": "E9kHC59KSjE",
+      "title": "M. Bison Ultimate Starter Guide - Street Fighter 6",
+      "gameId": "street-fighter-6",
+      "sourceKind": "creator",
+      "sourceChannel": "UC-zoo0r7MUN8qD34J8s3Pqw",
+      "channelId": "UC-zoo0r7MUN8qD34J8s3Pqw",
+      "channelTitle": "rooflemonger",
+      "publishedAt": "2024-06-30T11:00:19-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT4400S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "베가의 필살기, 슈퍼 아츠, 주요 기본기와 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=E9kHC59KSjE",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "E9kHC59KSjE",
+          "title": "M. Bison Ultimate Starter Guide - Street Fighter 6",
           "language": "en"
         }
       ],
@@ -28450,6 +28814,39 @@
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
     },
     {
+      "id": "KQn0uJ4VFzk",
+      "title": "How to Play Trigger (Main Mechanics, Builds, & Teams Full Guide) | ZZZ Made EZ",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelId": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelTitle": "The Sacred Spear",
+      "publishedAt": "2025-04-14T21:02:19-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1359S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "트리거의 기본 공격, 저격 자세, 강화 특수 스킬과 궁극기",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=KQn0uJ4VFzk",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "KQn0uJ4VFzk",
+          "title": "How to Play Trigger (Main Mechanics, Builds, & Teams Full Guide) | ZZZ Made EZ",
+          "language": "en"
+        }
+      ],
+      "characterId": "zenless-zone-zero:trigger",
+      "characterName": "트리거",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-04-02",
+      "characterReleaseOrder": 31,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "tyDsU4oEG98",
       "title": "Lucia: Pyroath | Punishing: Gray Raven | Character Ultimates | Finishers | Brief Moveset Showcase",
       "publishedAt": "2026-08-20T09:00:31-07:00",
@@ -28549,6 +28946,39 @@
           "id": "rWh8nDIkt6o",
           "title": "비비안 캐릭터 플레이 「꽃다발 같은 동경」 | 젠레스 존 제로",
           "language": "ko"
+        }
+      ],
+      "characterId": "zenless-zone-zero:vivian-banshee",
+      "characterName": "비비안",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-04-23",
+      "characterReleaseOrder": 32,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
+      "id": "g1KMrem5VH8",
+      "title": "How to Play Vivian (Main Mechanics, Builds, & Teams Full Guide) | ZZZ Made EZ",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelId": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelTitle": "The Sacred Spear",
+      "publishedAt": "2025-04-23T07:04:22-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1392S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "비비안의 기본 공격과 비행 자세, 깃털 기술 및 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=g1KMrem5VH8",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "g1KMrem5VH8",
+          "title": "How to Play Vivian (Main Mechanics, Builds, & Teams Full Guide) | ZZZ Made EZ",
+          "language": "en"
         }
       ],
       "characterId": "zenless-zone-zero:vivian-banshee",
@@ -28842,6 +29272,39 @@
       "characterReleaseBasis": "글로벌 정식 서비스 클래스 추가일"
     },
     {
+      "id": "Ev1_MZfkIYU",
+      "title": "Ultimate Scytheguard Guide! PVE/PVP Skills and Tips! Crystal of Atlan",
+      "gameId": "crystal-of-atlan",
+      "sourceKind": "creator",
+      "sourceChannel": "UCHXzRSxKOpHYwm9v2-TiCuQ",
+      "channelId": "UCHXzRSxKOpHYwm9v2-TiCuQ",
+      "channelTitle": "Gids",
+      "publishedAt": "2025-06-02T03:45:00-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1287S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "가드리퍼의 수련장 동작과 PvE·PvP 기술 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=Ev1_MZfkIYU",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "Ev1_MZfkIYU",
+          "title": "Ultimate Scytheguard Guide! PVE/PVP Skills and Tips! Crystal of Atlan",
+          "language": "en"
+        }
+      ],
+      "characterId": "crystal-of-atlan:scytheguard",
+      "characterName": "가드리퍼",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-05-28",
+      "characterReleaseOrder": 12,
+      "characterReleaseBasis": "글로벌 정식 서비스 클래스 추가일"
+    },
+    {
       "id": "Um78DAJq9KU",
       "title": "Gunner Class Display",
       "gameId": "crystal-of-atlan",
@@ -28862,6 +29325,39 @@
         {
           "id": "Um78DAJq9KU",
           "title": "Gunner Class Display",
+          "language": "en"
+        }
+      ],
+      "characterId": "crystal-of-atlan:gunner",
+      "characterName": "거너",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-05-28",
+      "characterReleaseOrder": 10,
+      "characterReleaseBasis": "글로벌 정식 서비스 클래스 추가일"
+    },
+    {
+      "id": "oCJwGAPgDxo",
+      "title": "GUNNER IS EASY MODE IN CRYSTAL OF ATLAN! (Beginner PvE Guide 2025)",
+      "gameId": "crystal-of-atlan",
+      "sourceKind": "creator",
+      "sourceChannel": "UCHDfjRNfas1wnkEGRxP0X2A",
+      "channelId": "UCHDfjRNfas1wnkEGRxP0X2A",
+      "channelTitle": "Chezuget",
+      "publishedAt": "2025-06-24T19:06:02-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1970S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "거너 스킬 시연, 과열 관리, 공격 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=oCJwGAPgDxo",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "oCJwGAPgDxo",
+          "title": "GUNNER IS EASY MODE IN CRYSTAL OF ATLAN! (Beginner PvE Guide 2025)",
           "language": "en"
         }
       ],
@@ -30309,6 +30805,39 @@
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
     },
     {
+      "id": "zQuBOF1x9u0",
+      "title": "4K Slowmo! Lauma Burst & Skill! See the details clearly! (Genshin Impact)",
+      "gameId": "genshin-impact",
+      "sourceKind": "creator",
+      "sourceChannel": "UCdKXVbjCz4ZGoDuz3N7S-Gw",
+      "channelId": "UCdKXVbjCz4ZGoDuz3N7S-Gw",
+      "channelTitle": "Genshinfinity",
+      "publishedAt": "2025-09-15T07:21:14-07:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT144S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "라우마 원소전투 스킬 및 원소폭발 슬로모션",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=zQuBOF1x9u0",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "zQuBOF1x9u0",
+          "title": "4K Slowmo! Lauma Burst & Skill! See the details clearly! (Genshin Impact)",
+          "language": "en"
+        }
+      ],
+      "characterId": "genshin-impact:lauma",
+      "characterName": "라우마",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-09-10",
+      "characterReleaseOrder": 103,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "uFSFWQAnFa8",
       "title": "공명자 전투 모션 | 유노",
       "publishedAt": "2025-09-12T20:01:06-07:00",
@@ -30626,6 +31155,39 @@
           "id": "isYwc9YtwR4",
           "title": "루시아 캐릭터 플레이 「로프넷 인기 에테리얼 감정」 | 젠레스 존 제로",
           "language": "ko"
+        }
+      ],
+      "characterId": "zenless-zone-zero:lucia-elowen",
+      "characterName": "루시아",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-10-15",
+      "characterReleaseOrder": 41,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
+      "id": "YTyIxHFMSn0",
+      "title": "Lucia Simplified Guide | ZZZ Made EZ",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelId": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelTitle": "The Sacred Spear",
+      "publishedAt": "2025-10-15T18:14:25-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT339S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "루시아의 주요 기술과 운용",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=YTyIxHFMSn0",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "YTyIxHFMSn0",
+          "title": "Lucia Simplified Guide | ZZZ Made EZ",
+          "language": "en"
         }
       ],
       "characterId": "zenless-zone-zero:lucia-elowen",
@@ -36798,6 +37360,43 @@
       "referenceScope": "official-preview"
     },
     {
+      "id": "1zQT28f3NKY",
+      "title": "Блэкберд имба! Гайд на Блэкберд NTE : Neverness to Еverness",
+      "gameId": "neverness-to-everness",
+      "sourceKind": "creator",
+      "sourceChannel": "UCle_y2ZMOpiaj2GJvEeP2hA",
+      "channelId": "UCle_y2ZMOpiaj2GJvEeP2hA",
+      "channelTitle": "Miyuki",
+      "publishedAt": "2026-09-30T11:34:58+00:00",
+      "language": "ru",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1000S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "레이븐의 기본 공격, 특수 기술 및 궁극기",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=1zQT28f3NKY",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "localizedTitles": [
+        "Blackbird"
+      ],
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "1zQT28f3NKY",
+          "title": "Блэкберд имба! Гайд на Блэкберд NTE : Neverness to Еverness",
+          "language": "ru"
+        }
+      ],
+      "characterId": "neverness-to-everness:blackbird",
+      "characterName": "레이븐",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-09-30",
+      "characterReleaseOrder": 23,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "SZhPyIC89TA",
       "title": "록시 캐릭터 플레이 「관을 멘 수상한 그림자」 | 젠레스 존 제로",
       "publishedAt": "2026-09-24T21:00:00-07:00",
@@ -37129,6 +37728,40 @@
       "referenceScope": "official-preview"
     },
     {
+      "id": "rmpkC-EYJds",
+      "title": "THE COMPLETE AKANE RIN GUIDE! BUILD, AWAKENINGS & MORE! - NEVERNESS TO EVERNESS",
+      "gameId": "neverness-to-everness",
+      "sourceKind": "creator",
+      "sourceChannel": "UCv4PbJRpghyFoOBvPTXOdQw",
+      "channelId": "UCv4PbJRpghyFoOBvPTXOdQw",
+      "channelTitle": "ceejay",
+      "publishedAt": "2026-10-21T02:57:22+00:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT641S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "아카네 린의 전투 기술과 공격 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=rmpkC-EYJds",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "rmpkC-EYJds",
+          "title": "THE COMPLETE AKANE RIN GUIDE! BUILD, AWAKENINGS & MORE! - NEVERNESS TO EVERNESS",
+          "language": "en"
+        }
+      ],
+      "characterId": "neverness-to-everness:akane-rin",
+      "characterName": "아카네 린",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-10-21",
+      "characterReleaseOrder": 24,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "QKNAlmj_X_0",
       "title": "피닉스 캐릭터 플레이 「죽지 마 도전」 | 젠레스 존 제로",
       "publishedAt": "2026-10-15T20:59:59-07:00",
@@ -37428,6 +38061,124 @@
       "characterReleaseDate": "2026-11-12",
       "characterReleaseOrder": 61,
       "characterReleaseBasis": "한국 / 글로벌 정식 출시"
+    },
+    {
+      "id": "zC1T7jlhPpQ",
+      "title": "「명일방주: 엔드필드」 오퍼레이터 전투 시연 - 케르",
+      "publishedAt": "2026-11-23T03:00:19+00:00",
+      "channelTitle": "명일방주: 엔드필드",
+      "channelId": "UCIf9gYpmmIJV7flBhUhuqYQ",
+      "gameId": "arknights-endfield",
+      "language": "",
+      "type": "출시 전 공식 시연",
+      "sourceChannel": "UCIf9gYpmmIJV7flBhUhuqYQ",
+      "sourceKind": "official",
+      "gameVerified": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "zC1T7jlhPpQ",
+          "title": "「명일방주: 엔드필드」 오퍼레이터 전투 시연 - 케르",
+          "language": ""
+        }
+      ],
+      "characterId": "arknights-endfield:kay",
+      "characterName": "케르",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-11-25",
+      "characterReleaseOrder": null,
+      "characterReleaseBasis": "1.7 버전 정식 출시일",
+      "referenceScope": "official-preview"
+    },
+    {
+      "id": "7RmyLuXeftw",
+      "title": "A Textbook Vanguard? Kay Guide to Rotations, Builds & Teams | AKEF",
+      "gameId": "arknights-endfield",
+      "sourceKind": "creator",
+      "sourceChannel": "UCShVdeb9VPrUs-O_Nj2FXNA",
+      "channelId": "UCShVdeb9VPrUs-O_Nj2FXNA",
+      "channelTitle": "Lin-0",
+      "publishedAt": "2026-11-25T22:14:22+00:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1970S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "케르 기본 공격, 배틀·연계 스킬 및 궁극기",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=7RmyLuXeftw",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "7RmyLuXeftw",
+          "title": "A Textbook Vanguard? Kay Guide to Rotations, Builds & Teams | AKEF",
+          "language": "en"
+        }
+      ],
+      "characterId": "arknights-endfield:kay",
+      "characterName": "케르",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-11-25",
+      "characterReleaseOrder": null,
+      "characterReleaseBasis": "1.7 버전 정식 출시일"
+    },
+    {
+      "id": "ZNf4RekyVJ8",
+      "title": "태양을 가져온 자 캐릭터 플레이 「태양이 지기 전에」 | 젠레스 존 제로",
+      "publishedAt": "2026-11-25T04:00:00+00:00",
+      "channelTitle": "젠레스 존 제로",
+      "channelId": "UCmry1hfaRHI_iTfxUMhC8mA",
+      "gameId": "zenless-zone-zero",
+      "language": "ko",
+      "type": "출시 전 공식 시연",
+      "sourceChannel": "@ZZZ_KO",
+      "sourceKind": "official",
+      "gameVerified": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "ZNf4RekyVJ8",
+          "title": "태양을 가져온 자 캐릭터 플레이 「태양이 지기 전에」 | 젠레스 존 제로",
+          "language": "ko"
+        }
+      ],
+      "characterId": "zenless-zone-zero:sunbringer",
+      "characterName": "태양을 가져온 자",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-12-02",
+      "characterReleaseOrder": null,
+      "characterReleaseBasis": "3.4 버전 출시 예정",
+      "referenceScope": "official-preview"
+    },
+    {
+      "id": "ex-JoebggiE",
+      "title": "이환 캐릭터 쇼케이스 丨Exe",
+      "publishedAt": "2026-11-26T02:00:10+00:00",
+      "channelTitle": "이환",
+      "channelId": "UC0042GfGERAl0AzXR0j8TPA",
+      "gameId": "neverness-to-everness",
+      "language": "ko",
+      "type": "출시 전 공식 시연",
+      "sourceChannel": "@NTE_KO",
+      "sourceKind": "official",
+      "gameVerified": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "ex-JoebggiE",
+          "title": "이환 캐릭터 쇼케이스 丨Exe",
+          "language": "ko"
+        }
+      ],
+      "characterId": "neverness-to-everness:exe",
+      "characterName": "Exe",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-12-02",
+      "characterReleaseOrder": null,
+      "characterReleaseBasis": "1.5 후반 출시 예정",
+      "referenceScope": "official-preview"
     },
     {
       "id": "dxJ3dfWjby8",
@@ -37884,6 +38635,40 @@
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
+      "id": "G0zK9ASmLrE",
+      "title": "【검은사막】2026년 8월 각성 자이언트 | PVE 가이드 | Awakening Berserker | PVE Guide",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelId": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelTitle": "얌비얌 YamBiYam",
+      "publishedAt": "2026-08-21T23:30:55+00:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1850S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 각성 자이언트의 기본·숙련 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=G0zK9ASmLrE",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "G0zK9ASmLrE",
+          "title": "【검은사막】2026년 8월 각성 자이언트 | PVE 가이드 | Awakening Berserker | PVE Guide",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:12",
+      "characterName": "자이언트",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 4,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
       "id": "1lM3l75lH90",
       "title": "[검은사막] 금수랑 각성 전투 영상",
       "localizedTitles": [
@@ -38109,6 +38894,74 @@
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
+      "id": "9sPk-DPTWf0",
+      "title": "검은사막(BDO) 끝없이 몰아치는 전승 무사 사냥(PVE) 가이드.",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCYynGWFMmfYIASLXA6Pys0w",
+      "channelId": "UCYynGWFMmfYIASLXA6Pys0w",
+      "channelTitle": "KIMO키모",
+      "publishedAt": "2026-10-08T11:00:16+00:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1041S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 전승 무사의 이동 기술 및 공격 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=9sPk-DPTWf0",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "9sPk-DPTWf0",
+          "title": "검은사막(BDO) 끝없이 몰아치는 전승 무사 사냥(PVE) 가이드.",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:20",
+      "characterName": "무사",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 6,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "sUYYhJLwgnw",
+      "title": "검은사막(BDO) 무신도의 압도적 파괴력 각성 무사 사냥(PVE) 가이드.",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCYynGWFMmfYIASLXA6Pys0w",
+      "channelId": "UCYynGWFMmfYIASLXA6Pys0w",
+      "channelTitle": "KIMO키모",
+      "publishedAt": "2026-10-08T11:00:22+00:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT957S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 각성 무사의 이동 기술 및 공격 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=sUYYhJLwgnw",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "sUYYhJLwgnw",
+          "title": "검은사막(BDO) 무신도의 압도적 파괴력 각성 무사 사냥(PVE) 가이드.",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:20",
+      "characterName": "무사",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 6,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
       "id": "jscUC_beL2k",
       "title": "[검은사막] 매화 각성 전투 영상",
       "localizedTitles": [
@@ -38205,6 +39058,40 @@
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
+      "id": "mHQoVuSkv1E",
+      "title": "검은사막 전승 매화 스킬 콤보 가이드 🌸 | 26.09.16 패치 기준 | Succession Maehwa Combo Guide | BDO",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCpkJNnKvv8snp0zPq2TTUVw",
+      "channelId": "UCpkJNnKvv8snp0zPq2TTUVw",
+      "channelTitle": "쥬르",
+      "publishedAt": "2026-09-16T14:51:17+00:00",
+      "language": "ko",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT132S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "검은사막 PC 전승 매화의 패치 후 스킬 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=mHQoVuSkv1E",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "mHQoVuSkv1E",
+          "title": "검은사막 전승 매화 스킬 콤보 가이드 🌸 | 26.09.16 패치 기준 | Succession Maehwa Combo Guide | BDO",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:21",
+      "characterName": "매화",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 7,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
       "id": "Mt3rPk8tuNE",
       "title": "[검은사막] 발키리 각성 전투 영상",
       "localizedTitles": [
@@ -38290,6 +39177,44 @@
         {
           "id": "YmnyiiXzSuA",
           "title": "[검은사막] 발키리 전투 영상",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:24",
+      "characterName": "발키리",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 8,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "KOXIzCG5Jos",
+      "title": "밸패 이후 5월 각성/ 전승 발키리 평가! [콤보랑 특화도 있어용~]",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UC_dz1SBI2RTWGs4muFT4LpA",
+      "channelId": "UC_dz1SBI2RTWGs4muFT4LpA",
+      "channelTitle": "토친",
+      "publishedAt": "2026-05-18T01:15:01-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT953S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 전승·각성 발키리의 콤보 비교",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=KOXIzCG5Jos",
+      "reviewedAt": "2026-11-27",
+      "reviewedAfterCharacterRelease": true,
+      "weaponTags": [
+        "sword",
+        "shield",
+        "spear"
+      ],
+      "variants": [
+        {
+          "id": "KOXIzCG5Jos",
+          "title": "밸패 이후 5월 각성/ 전승 발키리 평가! [콤보랑 특화도 있어용~]",
           "language": "ko"
         }
       ],

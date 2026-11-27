@@ -13796,6 +13796,45 @@
       "releaseOrder": 1,
       "releaseBasis": "PS5 본편 출시일",
       "source": "https://www.playstation.com/ko-kr/games/stellar-blade/"
+    },
+    {
+      "id": "arknights-endfield:kay",
+      "gameId": "arknights-endfield",
+      "name": "케르",
+      "aliases": [
+        "Kay",
+        "케르"
+      ],
+      "releaseDate": "2026-11-25",
+      "releaseBasis": "1.7 버전 정식 출시일",
+      "source": "https://endfield.gryphline.com/ko-kr/news/0740",
+      "weaponTags": [
+        "spear"
+      ],
+      "weaponTagSource": "https://www.youtube.com/watch?v=zC1T7jlhPpQ"
+    },
+    {
+      "id": "neverness-to-everness:exe",
+      "gameId": "neverness-to-everness",
+      "name": "Exe",
+      "aliases": [
+        "Exe"
+      ],
+      "releaseDate": "2026-12-02",
+      "releaseBasis": "1.5 후반 출시 예정",
+      "source": "https://www.gamespress.com/zh-CN/NTE-Version-15-Once-Upon-a-Glitched-Call-Brings-a-New-Mystery-to-Hethe"
+    },
+    {
+      "id": "zenless-zone-zero:sunbringer",
+      "gameId": "zenless-zone-zero",
+      "name": "태양을 가져온 자",
+      "aliases": [
+        "태양을 가져온 자",
+        "Sunbringer"
+      ],
+      "releaseDate": "2026-12-02",
+      "releaseBasis": "3.4 버전 출시 예정",
+      "source": "https://zenless.hoyoverse.com/ko-kr/news/167400?lang=ko-kr"
     }
   ]
 }
