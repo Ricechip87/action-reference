@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T11:03:57.021655+00:00",
+  "updatedAt": "2026-12-04T11:04:54.838947+00:00",
   "source": "rss",
   "channels": [
     {
@@ -99,7 +99,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 0
+      "matchedCount": 1
     },
     {
       "gameId": "wuthering-waves",
@@ -135,7 +135,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 1
+      "matchedCount": 0
     },
     {
       "gameId": "wuthering-waves",
@@ -237,13 +237,22 @@
       "matchedCount": 1
     },
     {
+      "gameId": "wuthering-waves",
+      "channel": "UCmieU1xWtoXrUy7tm0JkcMQ",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
       "gameId": "zenless-zone-zero",
       "channel": "@ZZZ_KO",
       "ok": true,
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 2
+      "matchedCount": 1
     },
     {
       "gameId": "zenless-zone-zero",
@@ -270,7 +279,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 0
+      "matchedCount": 1
     },
     {
       "gameId": "zenless-zone-zero",
@@ -442,6 +451,15 @@
       "rssError": null,
       "feedCount": 15,
       "matchedCount": 1
+    },
+    {
+      "gameId": "neverness-to-everness",
+      "channel": "UCkogArMePnl1g-XvL1EtL2w",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
     },
     {
       "gameId": "genshin-impact",
@@ -732,6 +750,15 @@
       "matchedCount": 0
     },
     {
+      "gameId": "genshin-impact",
+      "channel": "UC2y2aRgLOHxlwPDnDJnwIZg",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
       "gameId": "arknights-endfield",
       "channel": "UCIf9gYpmmIJV7flBhUhuqYQ",
       "ok": true,
@@ -756,7 +783,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 2
+      "matchedCount": 0
     },
     {
       "gameId": "arknights-endfield",
@@ -802,6 +829,15 @@
       "rssError": null,
       "feedCount": 15,
       "matchedCount": 1
+    },
+    {
+      "gameId": "arknights-endfield",
+      "channel": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 2
     },
     {
       "gameId": "punishing-gray-raven",
@@ -954,7 +990,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 2
+      "matchedCount": 0
     },
     {
       "gameId": "granblue-relink",
@@ -1000,6 +1036,15 @@
       "rssError": null,
       "feedCount": 15,
       "matchedCount": 1
+    },
+    {
+      "gameId": "vindictus",
+      "channel": "UCgUmWCozL0YigSqgDlR6PXA",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
     },
     {
       "gameId": "vindictus-defying-fate",
@@ -1071,7 +1116,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 2
+      "matchedCount": 0
     },
     {
       "gameId": "black-desert-pc",
@@ -1085,6 +1130,33 @@
     {
       "gameId": "black-desert-pc",
       "channel": "UC_dz1SBI2RTWGs4muFT4LpA",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
+      "gameId": "black-desert-pc",
+      "channel": "UCLvLZG3HOJAqhG3vHxpC1CA",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
+      "gameId": "black-desert-pc",
+      "channel": "UCFQ-3VuzA_R8VnhYKderq0Q",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
+      "gameId": "black-desert-pc",
+      "channel": "UCMCiBEvVS06Jf5RtK-wiY1w",
       "ok": true,
       "via": "rss",
       "rssError": null,
@@ -1256,6 +1328,15 @@
     {
       "gameId": "monster-hunter-rise",
       "channel": "UCb8ZXCDFxAlgRO6m4vxI0Ig",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
+      "gameId": "monster-hunter-rise",
+      "channel": "UCSM2KIj41j6SM4XQCUHSfVA",
       "ok": true,
       "via": "rss",
       "rssError": null,
@@ -1461,6 +1542,24 @@
       "matchedCount": 0
     },
     {
+      "gameId": "crystal-of-atlan",
+      "channel": "UCBy0Py58LN6avUczdfgh13g",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
+      "gameId": "crystal-of-atlan",
+      "channel": "UCCO5KtWopFY3WtSjVc2d1pA",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
       "gameId": "lost-ark",
       "channel": "UCL3gnarNIeI_M0cFxjNYdAA",
       "ok": true,
@@ -1549,6 +1648,15 @@
       "rssError": null,
       "feedCount": 15,
       "matchedCount": 0
+    },
+    {
+      "gameId": "lost-ark",
+      "channel": "UChacVY0dENXO5vzFumYRHUg",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 1
     },
     {
       "gameId": "nioh-2",
@@ -2906,8 +3014,8 @@
       "type": "해설 가이드",
       "gameVerified": true,
       "referenceScope": "commentary-guide",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=BQi8X6b5tw0",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UC2tECKJ5Tqj_kNePGQTZccg/videos",
       "reviewedAt": "2026-11-17",
       "reviewedAfterCharacterRelease": true,
       "duration": "PT41S",
@@ -2924,7 +3032,13 @@
       "characterKind": "character",
       "characterReleaseDate": "2018-11-07",
       "characterReleaseOrder": 10,
-      "characterReleaseBasis": "한국 첫 공개 서비스 시작일"
+      "characterReleaseBasis": "한국 첫 공개 서비스 시작일",
+      "publicationWindow": {
+        "earliest": "2021-11-28",
+        "latest": "2022-11-28",
+        "label": "4년 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "FjrjCpCXhTk",
@@ -3437,8 +3551,8 @@
       "type": "캐릭터 무브셋",
       "gameVerified": true,
       "referenceScope": "moveset",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=4QI5cQ-Yi3w",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCD13be145gY4oybncdkPqlQ/videos",
       "reviewedAt": "2026-11-17",
       "reviewedAfterCharacterRelease": true,
       "duration": "PT628S",
@@ -3455,7 +3569,13 @@
       "characterKind": "character",
       "characterReleaseDate": "2018-11-07",
       "characterReleaseOrder": 4,
-      "characterReleaseBasis": "한국 첫 공개 서비스 시작일"
+      "characterReleaseBasis": "한국 첫 공개 서비스 시작일",
+      "publicationWindow": {
+        "earliest": "2021-11-28",
+        "latest": "2022-11-28",
+        "label": "4년 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "JLWq0RjpnAk",
@@ -7049,6 +7169,39 @@
       "characterReleaseBasis": "본편 출시일"
     },
     {
+      "id": "uD9jCTNsKic",
+      "title": "仁王2 Nioh 2 | Kusarigama Skill Customization | PS4PRO",
+      "gameId": "nioh-2",
+      "sourceKind": "creator",
+      "sourceChannel": "UCLoCvEvOg3EubUOuT9GIGog",
+      "channelId": "UCLoCvEvOg3EubUOuT9GIGog",
+      "channelTitle": "Kagerasimaru",
+      "publishedAt": "2021-03-12T21:05:44-08:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT83S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "인왕 2 사슬낫의 자세별 개별 기술",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=uD9jCTNsKic",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "uD9jCTNsKic",
+          "title": "仁王2 Nioh 2 | Kusarigama Skill Customization | PS4PRO",
+          "language": "en"
+        }
+      ],
+      "characterId": "nioh-2:kusarigama",
+      "characterName": "사슬낫",
+      "characterKind": "weapon",
+      "characterReleaseDate": "2020-03-12",
+      "characterReleaseOrder": 5,
+      "characterReleaseBasis": "본편 출시일"
+    },
+    {
       "id": "HuHhlnW35KM",
       "title": "Nioh 2: Adept Lessons - 70 - Kusarigama Guide I",
       "gameId": "nioh-2",
@@ -8424,8 +8577,8 @@
       "type": "캐릭터 무브셋",
       "gameVerified": true,
       "referenceScope": "moveset",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=LP0zjvjtzGs",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCxqx-qcNEsVTg0c-jy5ZbjA/videos",
       "reviewedAt": "2026-11-17",
       "reviewedAfterCharacterRelease": true,
       "referenceCoverageNote": "얼음 원소 여행자 기본 공격·원소전투 스킬·원소폭발",
@@ -8442,7 +8595,14 @@
       "characterKind": "character",
       "characterReleaseDate": "2020-09-28",
       "characterReleaseOrder": 13,
-      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
+      "publicationWindow": {
+        "earliest": "2026-06-28",
+        "latest": "2026-07-28",
+        "label": "4개월 전",
+        "capturedAt": "2026-11-28"
+      },
+      "requiresReleaseWindow": false
     },
     {
       "id": "_6Tx9Z8J4vY",
@@ -9338,10 +9498,10 @@
       "characterReleaseOrder": 24,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2021-11-16",
-        "latest": "2022-11-16",
+        "earliest": "2021-11-28",
+        "latest": "2022-11-28",
         "label": "4년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -9873,10 +10033,10 @@
       "characterReleaseOrder": 29,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2020-11-16",
-        "latest": "2021-11-16",
+        "earliest": "2020-11-28",
+        "latest": "2021-11-28",
         "label": "5년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -10914,6 +11074,39 @@
       "characterKind": "weapon",
       "characterReleaseDate": "2021-03-26",
       "characterReleaseOrder": 5,
+      "characterReleaseBasis": "작품·확장판의 최초 정식 발매일"
+    },
+    {
+      "id": "n1-hS_JrsSA",
+      "title": "A Revolutionary Heavy Bowgun Guide - Monster Hunter Rise",
+      "gameId": "monster-hunter-rise",
+      "sourceKind": "creator",
+      "sourceChannel": "UCSM2KIj41j6SM4XQCUHSfVA",
+      "channelId": "UCSM2KIj41j6SM4XQCUHSfVA",
+      "channelTitle": "Vilithos",
+      "publishedAt": "2021-06-18T09:30:12-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1634S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "라이즈 헤비보우건의 차지샷·교체 기술과 탄종 운용",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=n1-hS_JrsSA",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "n1-hS_JrsSA",
+          "title": "A Revolutionary Heavy Bowgun Guide - Monster Hunter Rise",
+          "language": "en"
+        }
+      ],
+      "characterId": "monster-hunter-rise:heavy-bowgun",
+      "characterName": "헤비보우건",
+      "characterKind": "weapon",
+      "characterReleaseDate": "2021-03-26",
+      "characterReleaseOrder": 13,
       "characterReleaseBasis": "작품·확장판의 최초 정식 발매일"
     },
     {
@@ -12364,10 +12557,10 @@
       "gameId": "genshin-impact",
       "publishedAt": "",
       "publicationWindow": {
-        "earliest": "2021-11-16",
-        "latest": "2022-11-16",
+        "earliest": "2021-11-28",
+        "latest": "2022-11-28",
         "label": "4년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCEEEWJDgHrAQn_7NyWSe9mQ",
       "channelTitle": "Fluffintu",
@@ -13078,10 +13271,10 @@
       "characterReleaseOrder": 41,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2020-11-16",
-        "latest": "2021-11-16",
+        "earliest": "2020-11-28",
+        "latest": "2021-11-28",
         "label": "5년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -13176,10 +13369,10 @@
       "gameId": "genshin-impact",
       "publishedAt": "2022-12-01T13:00:01+00:00",
       "publicationWindow": {
-        "earliest": "2022-11-16",
-        "latest": "2023-11-16",
+        "earliest": "2022-11-28",
+        "latest": "2023-11-28",
         "label": "3년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCEEEWJDgHrAQn_7NyWSe9mQ",
       "channelTitle": "Fluffintu",
@@ -15103,8 +15296,8 @@
       "type": "해설 가이드",
       "gameVerified": true,
       "referenceScope": "commentary-guide",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=ZowPCTSVFYs",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCBm8UC3QLuMVDAgQYViI_gA/videos",
       "reviewedAt": "2026-11-17",
       "reviewedAfterCharacterRelease": true,
       "duration": "PT355S",
@@ -15121,7 +15314,13 @@
       "characterKind": "weapon",
       "characterReleaseDate": "2022-06-30",
       "characterReleaseOrder": 14,
-      "characterReleaseBasis": "작품·확장판의 최초 정식 발매일"
+      "characterReleaseBasis": "작품·확장판의 최초 정식 발매일",
+      "publicationWindow": {
+        "earliest": "2022-11-28",
+        "latest": "2023-11-28",
+        "label": "3년 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "BSIAriabitg",
@@ -15374,6 +15573,40 @@
         {
           "id": "jmPocccCrT8",
           "title": "[로스트아크] 신규 클래스 '기상술사' 미리보기 | LOST ARK - New Class, Aeromancer",
+          "language": "ko"
+        }
+      ],
+      "characterId": "lost-ark:aeromancer",
+      "characterName": "기상술사",
+      "characterKind": "character",
+      "characterReleaseDate": "2022-07-06",
+      "characterReleaseOrder": 27,
+      "characterReleaseBasis": "한국 서비스 클래스 추가일"
+    },
+    {
+      "id": "7_7w7xS_vCw",
+      "title": "로스트아크 // 모든 스킬 이펙트 // 기상술사// Lost Ark",
+      "gameId": "lost-ark",
+      "sourceKind": "creator",
+      "sourceChannel": "UChacVY0dENXO5vzFumYRHUg",
+      "channelId": "UChacVY0dENXO5vzFumYRHUg",
+      "channelTitle": "엣민",
+      "publishedAt": "2022-07-06T11:26:25+00:00",
+      "language": "ko",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT528S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "기상술사의 기본 공격·이동기·시각 효과가 다른 스킬·각성기 2종",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=7_7w7xS_vCw",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "7_7w7xS_vCw",
+          "title": "로스트아크 // 모든 스킬 이펙트 // 기상술사// Lost Ark",
           "language": "ko"
         }
       ],
@@ -15898,10 +16131,10 @@
       "characterReleaseOrder": 54,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2021-11-16",
-        "latest": "2022-11-16",
+        "earliest": "2021-11-28",
+        "latest": "2022-11-28",
         "label": "4년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -15995,10 +16228,10 @@
       "characterReleaseOrder": 55,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2021-11-16",
-        "latest": "2022-11-16",
+        "earliest": "2021-11-28",
+        "latest": "2022-11-28",
         "label": "4년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -16064,10 +16297,10 @@
       "characterReleaseOrder": 56,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2021-11-16",
-        "latest": "2022-11-16",
+        "earliest": "2021-11-28",
+        "latest": "2022-11-28",
         "label": "4년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -16133,10 +16366,10 @@
       "characterReleaseOrder": 57,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2021-11-16",
-        "latest": "2022-11-16",
+        "earliest": "2021-11-28",
+        "latest": "2022-11-28",
         "label": "4년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -16230,10 +16463,10 @@
       "characterReleaseOrder": 58,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2021-11-16",
-        "latest": "2022-11-16",
+        "earliest": "2021-11-28",
+        "latest": "2022-11-28",
         "label": "4년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -16327,10 +16560,10 @@
       "characterReleaseOrder": 59,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2022-11-16",
-        "latest": "2023-11-16",
-        "label": "3년 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2021-11-28",
+        "latest": "2022-11-28",
+        "label": "4년 전",
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -16396,10 +16629,10 @@
       "characterReleaseOrder": 60,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2022-11-16",
-        "latest": "2023-11-16",
+        "earliest": "2022-11-28",
+        "latest": "2023-11-28",
         "label": "3년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -16465,10 +16698,10 @@
       "characterReleaseOrder": 61,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2022-11-16",
-        "latest": "2023-11-16",
+        "earliest": "2022-11-28",
+        "latest": "2023-11-28",
         "label": "3년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -16709,10 +16942,10 @@
       "characterReleaseOrder": 62,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2022-11-16",
-        "latest": "2023-11-16",
+        "earliest": "2022-11-28",
+        "latest": "2023-11-28",
         "label": "3년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCEEEWJDgHrAQn_7NyWSe9mQ/videos",
@@ -16815,10 +17048,10 @@
       "characterReleaseOrder": 63,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2022-11-16",
-        "latest": "2023-11-16",
+        "earliest": "2022-11-28",
+        "latest": "2023-11-28",
         "label": "3년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -17016,10 +17249,10 @@
       "characterReleaseOrder": 65,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2022-11-16",
-        "latest": "2023-11-16",
+        "earliest": "2022-11-28",
+        "latest": "2023-11-28",
         "label": "3년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -17113,10 +17346,10 @@
       "characterReleaseOrder": 66,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2022-11-16",
-        "latest": "2023-11-16",
+        "earliest": "2022-11-28",
+        "latest": "2023-11-28",
         "label": "3년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -17210,10 +17443,10 @@
       "characterReleaseOrder": 67,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2022-11-16",
-        "latest": "2023-11-16",
+        "earliest": "2022-11-28",
+        "latest": "2023-11-28",
         "label": "3년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCEEEWJDgHrAQn_7NyWSe9mQ/videos",
@@ -17690,8 +17923,8 @@
       "duration": "PT8187S",
       "referenceScope": "commentary-guide",
       "referenceCoverageNote": "릴리 기본기, 필살기, 슈퍼 아츠와 콤보",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=QozZS-RsXJA",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCyoEdSymlmPLvJ3PskwhHDg/videos",
       "reviewedAt": "2026-11-20",
       "reviewedAfterCharacterRelease": true,
       "variants": [
@@ -17706,7 +17939,14 @@
       "characterKind": "character",
       "characterReleaseDate": "2023-06-02",
       "characterReleaseOrder": 17,
-      "characterReleaseBasis": "본편 출시일"
+      "characterReleaseBasis": "본편 출시일",
+      "publicationWindow": {
+        "earliest": "2026-03-28",
+        "latest": "2026-04-28",
+        "label": "7개월 전",
+        "capturedAt": "2026-11-28"
+      },
+      "requiresReleaseWindow": false
     },
     {
       "id": "ezBR7RhRWII",
@@ -20668,10 +20908,10 @@
       "gameId": "granblue-relink",
       "publishedAt": "",
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
-        "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-04-28",
+        "latest": "2026-05-28",
+        "label": "6개월 전",
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCn_aYp-WejEzxkHvD_fYUGQ",
       "channelTitle": "Granblue Fantasy: Relink Official Channel",
@@ -21371,10 +21611,10 @@
       "gameId": "granblue-relink",
       "publishedAt": "",
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
-        "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-04-28",
+        "latest": "2026-05-28",
+        "label": "6개월 전",
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCn_aYp-WejEzxkHvD_fYUGQ",
       "channelTitle": "Granblue Fantasy: Relink Official Channel",
@@ -23430,10 +23670,10 @@
       "title": "【鳴潮】 秧秧 (ヤンヤン)  全モーション集 【Wuthering Waves】 Yangyang all Moveset animation Gameplay",
       "publishedAt": "",
       "publicationWindow": {
-        "earliest": "2026-06-16",
-        "latest": "2026-07-16",
-        "label": "4개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
+        "label": "5개월 전",
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCdjxkkxjG1sNP1PRHEJr4rw",
       "channelTitle": "ゲームシップ / Mercy",
@@ -23495,10 +23735,10 @@
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "requiresReleaseWindow": false,
       "publicationWindow": {
-        "earliest": "2024-11-16",
-        "latest": "2025-11-16",
+        "earliest": "2024-11-28",
+        "latest": "2025-11-28",
         "label": "1년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       }
     },
     {
@@ -24230,10 +24470,10 @@
       "characterReleaseOrder": 1,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-10-12",
-        "latest": "2026-10-19",
-        "label": "4주 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-09-28",
+        "latest": "2026-10-28",
+        "label": "1개월 전",
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -24638,10 +24878,10 @@
       "publishedAt": "2026-06-05",
       "publicationPrecision": "day",
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
         "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCcKrgrVaRAsjsrPXWAojC_w",
       "channelTitle": "Hugo HK",
@@ -24712,10 +24952,10 @@
       "publishedAt": "2025-10-11",
       "publicationPrecision": "day",
       "publicationWindow": {
-        "earliest": "2024-11-16",
-        "latest": "2025-11-16",
+        "earliest": "2024-11-28",
+        "latest": "2025-11-28",
         "label": "1년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCcKrgrVaRAsjsrPXWAojC_w",
       "channelTitle": "Hugo HK",
@@ -24883,10 +25123,10 @@
       "characterReleaseOrder": 10,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
         "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -25151,10 +25391,10 @@
       "title": "【モーションリファレンス】パイパー・ウィール【ゼンゼロ】",
       "publishedAt": "",
       "publicationWindow": {
-        "earliest": "2024-11-16",
-        "latest": "2025-11-16",
+        "earliest": "2024-11-28",
+        "latest": "2025-11-28",
         "label": "1년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCcKrgrVaRAsjsrPXWAojC_w",
       "channelTitle": "Hugo HK",
@@ -25368,10 +25608,10 @@
       "characterReleaseOrder": 85,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2023-11-16",
-        "latest": "2024-11-16",
+        "earliest": "2023-11-28",
+        "latest": "2024-11-28",
         "label": "2년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -25677,10 +25917,10 @@
       "publishedAt": "2025-10-12",
       "publicationPrecision": "day",
       "publicationWindow": {
-        "earliest": "2024-11-16",
-        "latest": "2025-11-16",
+        "earliest": "2024-11-28",
+        "latest": "2025-11-28",
         "label": "1년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCcKrgrVaRAsjsrPXWAojC_w",
       "channelTitle": "Hugo HK",
@@ -26717,8 +26957,8 @@
       "duration": "PT239S",
       "referenceScope": "motion-excerpt",
       "referenceCoverageNote": "2분부터 캐릭터 소개와 전투 동작",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=5CB74ZJs8d4",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCIJp_9RGR9ZcUDz4vNjSvzg/videos",
       "reviewedAt": "2026-11-20",
       "reviewedAfterCharacterRelease": true,
       "requiresReleaseWindow": false,
@@ -26734,7 +26974,13 @@
       "characterKind": "character",
       "characterReleaseDate": "2024-12-18",
       "characterReleaseOrder": 26,
-      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
+      "publicationWindow": {
+        "earliest": "2024-11-28",
+        "latest": "2025-11-28",
+        "label": "1년 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "46MoNcF0a2k",
@@ -28514,8 +28760,8 @@
       "type": "캐릭터 무브셋",
       "gameVerified": true,
       "referenceScope": "moveset",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=-FynJcQiG4o",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCuIKsoNRJDi2w4JYW85thoA/videos",
       "reviewedAt": "2026-11-17",
       "reviewedAfterCharacterRelease": true,
       "duration": "PT119S",
@@ -28531,7 +28777,14 @@
       "characterKind": "character",
       "characterReleaseDate": "2025-03-12",
       "characterReleaseOrder": 29,
-      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
+      "publicationWindow": {
+        "earliest": "2024-11-28",
+        "latest": "2025-11-28",
+        "label": "1년 전",
+        "capturedAt": "2026-11-28"
+      },
+      "requiresReleaseWindow": false
     },
     {
       "id": "q7dgk2k5ReI",
@@ -28708,6 +28961,39 @@
       "characterReleaseOrder": 97,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "referenceScope": "official-preview"
+    },
+    {
+      "id": "zph-eZClMic",
+      "title": "AERO ROVER IS A HEALER! Aero Rover Build Guide and Kit Breakdown | Wuthering Waves",
+      "gameId": "wuthering-waves",
+      "sourceKind": "creator",
+      "sourceChannel": "UCmieU1xWtoXrUy7tm0JkcMQ",
+      "channelId": "UCmieU1xWtoXrUy7tm0JkcMQ",
+      "channelTitle": "ItsDaveTV",
+      "publishedAt": "2025-04-04T07:30:39-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT919S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "방랑자·기류 기본 공격, 공명 스킬·해방, 변주 및 반주",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=zph-eZClMic",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "zph-eZClMic",
+          "title": "AERO ROVER IS A HEALER! Aero Rover Build Guide and Kit Breakdown | Wuthering Waves",
+          "language": "en"
+        }
+      ],
+      "characterId": "wuthering-waves:rover-aero",
+      "characterName": "방랑자·기류",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-03-27",
+      "characterReleaseOrder": 31,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
     },
     {
       "id": "6_bbVW9u-xw",
@@ -29791,6 +30077,39 @@
       "characterReleaseBasis": "라이징 출시 / 공식 DLC 발매일"
     },
     {
+      "id": "r2e-EX0URf8",
+      "title": "“ULTIMATE STARBREAKER GUIDE! Best Skills & Gear Build for DOMINATING PvP | Crystal of Atlan”",
+      "gameId": "crystal-of-atlan",
+      "sourceKind": "creator",
+      "sourceChannel": "UCBy0Py58LN6avUczdfgh13g",
+      "channelId": "UCBy0Py58LN6avUczdfgh13g",
+      "channelTitle": "Ashborne",
+      "publishedAt": "2025-08-03T09:38:49-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT644S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "스타브레이커의 PvP 기술과 운용",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=r2e-EX0URf8",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "r2e-EX0URf8",
+          "title": "“ULTIMATE STARBREAKER GUIDE! Best Skills & Gear Build for DOMINATING PvP | Crystal of Atlan”",
+          "language": "en"
+        }
+      ],
+      "characterId": "crystal-of-atlan:starbreaker",
+      "characterName": "Starbreaker",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-05-28",
+      "characterReleaseOrder": 16,
+      "characterReleaseBasis": "글로벌 정식 서비스 클래스 추가일"
+    },
+    {
       "id": "UDnAMmMZ0Lo",
       "title": "NEW CLASS: Starbreaker Class Display",
       "gameId": "crystal-of-atlan",
@@ -30158,6 +30477,39 @@
       "referenceScope": "official-preview"
     },
     {
+      "id": "QimrZYDmKWk",
+      "title": "Skirk Combos Are EASY! | Full N2D Guide (Controller, Mobile and PC)",
+      "gameId": "genshin-impact",
+      "sourceKind": "creator",
+      "sourceChannel": "UC2y2aRgLOHxlwPDnDJnwIZg",
+      "channelId": "UC2y2aRgLOHxlwPDnDJnwIZg",
+      "channelTitle": "Rhododo2",
+      "publishedAt": "2026-03-19T18:30:27-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT547S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "스커크의 기본 공격 연계와 캔슬 입력 해설",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=QimrZYDmKWk",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "QimrZYDmKWk",
+          "title": "Skirk Combos Are EASY! | Full N2D Guide (Controller, Mobile and PC)",
+          "language": "en"
+        }
+      ],
+      "characterId": "genshin-impact:skirk",
+      "characterName": "스커크",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-06-18",
+      "characterReleaseOrder": 101,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "Ws1pKw0tvxY",
       "title": "귤복복 캐릭터 플레이「절세맹호」 | 젠레스 존 제로",
       "publishedAt": "2025-06-19T21:00:04-07:00",
@@ -30377,6 +30729,39 @@
           "id": "ff8tvFTycIc",
           "title": "[CoA] 스킬 프리뷰 - 스파이편🕶️",
           "language": "ko"
+        }
+      ],
+      "characterId": "crystal-of-atlan:mystrix",
+      "characterName": "스파이",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-07-10",
+      "characterReleaseOrder": 17,
+      "characterReleaseBasis": "글로벌 정식 서비스 클래스 추가일"
+    },
+    {
+      "id": "JNBsTbBAGjA",
+      "title": "Crystal of Atlan: Master Mystrix's Gunfire Bloom - Skill Guide",
+      "gameId": "crystal-of-atlan",
+      "sourceKind": "creator",
+      "sourceChannel": "UCCO5KtWopFY3WtSjVc2d1pA",
+      "channelId": "UCCO5KtWopFY3WtSjVc2d1pA",
+      "channelTitle": "RealAsianRobot",
+      "publishedAt": "2025-07-11T04:30:30-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT379S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "마이스트릭스의 무기별 사격 기술과 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=JNBsTbBAGjA",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "JNBsTbBAGjA",
+          "title": "Crystal of Atlan: Master Mystrix's Gunfire Bloom - Skill Guide",
+          "language": "en"
         }
       ],
       "characterId": "crystal-of-atlan:mystrix",
@@ -31131,10 +31516,10 @@
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "requiresReleaseWindow": false,
       "publicationWindow": {
-        "earliest": "2024-11-16",
-        "latest": "2025-11-16",
+        "earliest": "2024-11-28",
+        "latest": "2025-11-28",
         "label": "1년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCxyN2G9cCKxtUWFoKfy247A/videos"
@@ -31298,8 +31683,8 @@
       "duration": "PT495S",
       "referenceScope": "command-list",
       "referenceCoverageNote": "C. 바이퍼 커맨드 기술 시연",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=AvJCsoWVArI",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UC4MqE5FKvc241rpcZE3t9PQ/videos",
       "reviewedAt": "2026-11-20",
       "reviewedAfterCharacterRelease": true,
       "requiresReleaseWindow": false,
@@ -31315,7 +31700,13 @@
       "characterKind": "character",
       "characterReleaseDate": "2025-10-15",
       "characterReleaseOrder": 28,
-      "characterReleaseBasis": "DLC 캐릭터 추가일"
+      "characterReleaseBasis": "DLC 캐릭터 추가일",
+      "publicationWindow": {
+        "earliest": "2024-11-28",
+        "latest": "2025-11-28",
+        "label": "1년 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "Cs9PNrfOKb0",
@@ -31324,10 +31715,10 @@
       "gameId": "granblue-versus-rising",
       "publishedAt": "",
       "publicationWindow": {
-        "earliest": "2024-11-16",
-        "latest": "2025-11-16",
+        "earliest": "2024-11-28",
+        "latest": "2025-11-28",
         "label": "1년 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UClgrS5WzqIn_0Ba4yly0edg",
       "channelTitle": "Cygames EN",
@@ -31793,7 +32184,15 @@
       "characterKind": "character",
       "characterReleaseDate": "2025-12-10",
       "characterReleaseOrder": 29,
-      "characterReleaseBasis": "한국 서비스 클래스 추가일"
+      "characterReleaseBasis": "한국 서비스 클래스 추가일",
+      "publicationWindow": {
+        "earliest": "2026-01-28",
+        "latest": "2026-02-28",
+        "label": "9개월 전",
+        "capturedAt": "2026-11-28"
+      },
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCFNvImQPCQUsEUWZmpV-AiQ/videos"
     },
     {
       "id": "0UVZRIHDCPw",
@@ -31884,10 +32283,10 @@
       "characterReleaseOrder": 86,
       "characterReleaseBasis": "글로벌 서비스 출시 순서 (기체별 구분)",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
-        "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
+        "label": "3개월 전",
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCDxOGM9TRLG9Qc0a_I6vP8A/videos",
@@ -31934,6 +32333,39 @@
           "id": "G0wc63vYgnE",
           "title": "엽빛나 캐릭터 플레이 「저편의 빛」 | 젠레스 존 제로",
           "language": "ko"
+        }
+      ],
+      "characterId": "zenless-zone-zero:ye-shunguang",
+      "characterName": "엽빛나",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-12-30",
+      "characterReleaseOrder": 46,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
+      "id": "GZSpK_QTjM8",
+      "title": "Ye Shunguang Simplified Guide | ZZZ Made EZ",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelId": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelTitle": "The Sacred Spear",
+      "publishedAt": "2025-12-30T22:45:20-08:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT366S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "엽빛나의 기술과 운용 해설",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=GZSpK_QTjM8",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "GZSpK_QTjM8",
+          "title": "Ye Shunguang Simplified Guide | ZZZ Made EZ",
+          "language": "en"
         }
       ],
       "characterId": "zenless-zone-zero:ye-shunguang",
@@ -32150,6 +32582,39 @@
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
     },
     {
+      "id": "fbubyoaksIU",
+      "title": "Snowshine - Character Showcase | Arknights: Endfield",
+      "gameId": "arknights-endfield",
+      "sourceKind": "creator",
+      "sourceChannel": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelId": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelTitle": "GachaStage",
+      "publishedAt": "2026-10-04T06:45:35-07:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT176S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "스노우샤인의 기술·궁극기와 실제 교전",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=fbubyoaksIU",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "fbubyoaksIU",
+          "title": "Snowshine - Character Showcase | Arknights: Endfield",
+          "language": "en"
+        }
+      ],
+      "characterId": "arknights-endfield:snowshine",
+      "characterName": "스노우샤인",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-01-22",
+      "characterReleaseOrder": 5,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "rfgDMpVjIHE",
       "title": "「명일방주: 엔드필드」 오퍼레이터 전투 시연 - 아델리아",
       "publishedAt": "2026-01-15T19:01:15-08:00",
@@ -32177,6 +32642,140 @@
       "characterReleaseOrder": 6,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "referenceScope": "official-preview"
+    },
+    {
+      "id": "MbN3eUM49yg",
+      "title": "Ardelia - Character Showcase | Arknights: Endfield",
+      "gameId": "arknights-endfield",
+      "sourceKind": "creator",
+      "sourceChannel": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelId": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelTitle": "GachaStage",
+      "publishedAt": "2026-10-11T06:45:24-07:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT220S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "아델리아의 기술·궁극기와 실제 교전",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=MbN3eUM49yg",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "MbN3eUM49yg",
+          "title": "Ardelia - Character Showcase | Arknights: Endfield",
+          "language": "en"
+        }
+      ],
+      "characterId": "arknights-endfield:ardelia",
+      "characterName": "아델리아",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-01-22",
+      "characterReleaseOrder": 6,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
+      "id": "aAsVDARrdXo",
+      "title": "Avywenna - Character Showcase | Arknights: Endfield",
+      "gameId": "arknights-endfield",
+      "sourceKind": "creator",
+      "sourceChannel": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelId": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelTitle": "GachaStage",
+      "publishedAt": "2026-10-25T14:45:27+00:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT188S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "아비웨나의 기술·궁극기와 실제 교전",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=aAsVDARrdXo",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "aAsVDARrdXo",
+          "title": "Avywenna - Character Showcase | Arknights: Endfield",
+          "language": "en"
+        }
+      ],
+      "characterId": "arknights-endfield:avywenna",
+      "characterName": "아비웨나",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-01-22",
+      "characterReleaseOrder": 7,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
+      "id": "IFaYRdIcytI",
+      "title": "Arclight - Character Showcase | Arknights: Endfield",
+      "gameId": "arknights-endfield",
+      "sourceKind": "creator",
+      "sourceChannel": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelId": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelTitle": "GachaStage",
+      "publishedAt": "2026-09-27T06:45:03-07:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT196S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "아크라이트의 기술·궁극기와 실제 교전",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=IFaYRdIcytI",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "IFaYRdIcytI",
+          "title": "Arclight - Character Showcase | Arknights: Endfield",
+          "language": "en"
+        }
+      ],
+      "characterId": "arknights-endfield:arclight",
+      "characterName": "아크라이트",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-01-22",
+      "characterReleaseOrder": 9,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
+      "id": "ONhqZeCIPUM",
+      "title": "Alesh - Character Showcase | Arknights: Endfield",
+      "gameId": "arknights-endfield",
+      "sourceKind": "creator",
+      "sourceChannel": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelId": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelTitle": "GachaStage",
+      "publishedAt": "2026-11-22T14:45:23+00:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT187S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "알레쉬의 기술·궁극기와 실제 교전",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=ONhqZeCIPUM",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "ONhqZeCIPUM",
+          "title": "Alesh - Character Showcase | Arknights: Endfield",
+          "language": "en"
+        }
+      ],
+      "characterId": "arknights-endfield:alesh",
+      "characterName": "알레쉬",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-01-22",
+      "characterReleaseOrder": 11,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
     },
     {
       "id": "0sMsXF7f7Qk",
@@ -32633,10 +33232,10 @@
       "characterReleaseOrder": 87,
       "characterReleaseBasis": "글로벌 서비스 출시 순서 (기체별 구분)",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
-        "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
+        "label": "3개월 전",
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCDxOGM9TRLG9Qc0a_I6vP8A/videos",
@@ -32801,10 +33400,10 @@
       "gameId": "granblue-versus-rising",
       "publishedAt": "2026-02-09T01:59:37+00:00",
       "publicationWindow": {
-        "earliest": "2026-01-16",
-        "latest": "2026-02-16",
+        "earliest": "2026-01-28",
+        "latest": "2026-02-28",
         "label": "9개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UClgrS5WzqIn_0Ba4yly0edg",
       "channelTitle": "Cygames EN",
@@ -32873,8 +33472,8 @@
       "type": "개별 기술 모션",
       "gameVerified": true,
       "referenceScope": "skill-excerpt",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=mEDA4jsrvNw",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCq0C8ZgViebMpb4dPBmwdbA/videos",
       "reviewedAt": "2026-11-17",
       "reviewedAfterCharacterRelease": true,
       "duration": "PT29S",
@@ -32891,7 +33490,13 @@
       "characterKind": "character",
       "characterReleaseDate": "2026-02-26",
       "characterReleaseOrder": 47,
-      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
+      "publicationWindow": {
+        "earliest": "2026-01-28",
+        "latest": "2026-02-28",
+        "label": "9개월 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "XKceT_Iu7Ic",
@@ -32909,6 +33514,39 @@
           "id": "XKceT_Iu7Ic",
           "title": "아리아 캐릭터 플레이 「서곡: 기계의 소원」 | 젠레스 존 제로",
           "language": "ko"
+        }
+      ],
+      "characterId": "zenless-zone-zero:aria",
+      "characterName": "아리아",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-03-04",
+      "characterReleaseOrder": 49,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
+      "id": "UYO69igXqf8",
+      "title": "Aria Simplified Guide | ZZZ Made EZ",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelId": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelTitle": "The Sacred Spear",
+      "publishedAt": "2026-03-04T18:44:28-08:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT373S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "아리아의 주요 기술과 운용 해설",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=UYO69igXqf8",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "UYO69igXqf8",
+          "title": "Aria Simplified Guide | ZZZ Made EZ",
+          "language": "en"
         }
       ],
       "characterId": "zenless-zone-zero:aria",
@@ -33063,10 +33701,10 @@
       "characterReleaseOrder": 88,
       "characterReleaseBasis": "글로벌 서비스 출시 순서 (기체별 구분)",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
-        "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
+        "label": "3개월 전",
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCDxOGM9TRLG9Qc0a_I6vP8A/videos",
@@ -33124,8 +33762,8 @@
       "duration": "PT506S",
       "referenceScope": "moveset",
       "referenceCoverageNote": "알렉스 기본기, 고유기, 필살기, 슈퍼 아츠, 잡기와 이동",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=epctrIOQv-M",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCK3oHS1T6j-DJ-x-LWv_5mA/videos",
       "reviewedAt": "2026-11-20",
       "reviewedAfterCharacterRelease": true,
       "requiresReleaseWindow": false,
@@ -33141,7 +33779,13 @@
       "characterKind": "character",
       "characterReleaseDate": "2026-03-17",
       "characterReleaseOrder": 29,
-      "characterReleaseBasis": "DLC 캐릭터 추가일"
+      "characterReleaseBasis": "DLC 캐릭터 추가일",
+      "publicationWindow": {
+        "earliest": "2026-02-28",
+        "latest": "2026-03-28",
+        "label": "8개월 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "ne8Blx9pkqo",
@@ -33255,10 +33899,10 @@
       "characterReleaseOrder": 50,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-04-16",
-        "latest": "2026-05-16",
+        "earliest": "2026-04-28",
+        "latest": "2026-05-28",
         "label": "6개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -33471,10 +34115,10 @@
       "characterReleaseOrder": 51,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-07-16",
-        "latest": "2026-08-16",
-        "label": "3개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-06-28",
+        "latest": "2026-07-28",
+        "label": "4개월 전",
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -33598,10 +34242,10 @@
       "characterReleaseOrder": 89,
       "characterReleaseBasis": "글로벌 서비스 출시 순서 (기체별 구분)",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
-        "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
+        "label": "3개월 전",
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCDxOGM9TRLG9Qc0a_I6vP8A/videos",
@@ -33860,10 +34504,10 @@
       "characterReleaseOrder": 7,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
         "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCca8OKY6cbiLbcJlRmWyDLQ/videos",
@@ -33934,10 +34578,10 @@
       "characterReleaseOrder": 9,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
         "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCca8OKY6cbiLbcJlRmWyDLQ/videos",
@@ -34548,10 +35192,10 @@
       "characterReleaseOrder": 53,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-07-16",
-        "latest": "2026-08-16",
-        "label": "3개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-06-28",
+        "latest": "2026-07-28",
+        "label": "4개월 전",
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -34690,10 +35334,10 @@
       "characterReleaseOrder": 90,
       "characterReleaseBasis": "글로벌 서비스 출시 순서 (기체별 구분)",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
-        "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
+        "label": "3개월 전",
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCDxOGM9TRLG9Qc0a_I6vP8A/videos",
@@ -34752,10 +35396,10 @@
       "characterReleaseOrder": 17,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-06-16",
-        "latest": "2026-07-16",
-        "label": "4개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
+        "label": "5개월 전",
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCca8OKY6cbiLbcJlRmWyDLQ/videos",
@@ -34861,10 +35505,10 @@
       "reviewedAt": "2026-11-13",
       "reviewedAfterCharacterRelease": true,
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
         "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "variants": [
         {
@@ -34924,10 +35568,10 @@
       "reviewedAt": "2026-11-13",
       "reviewedAfterCharacterRelease": true,
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
         "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "variants": [
         {
@@ -34950,10 +35594,10 @@
       "publishedAt": "2026-06-13",
       "publicationPrecision": "day",
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
         "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCdjxkkxjG1sNP1PRHEJr4rw",
       "channelTitle": "ゲームシップ / Mercy",
@@ -35028,10 +35672,10 @@
       "publishedAt": "2026-06-15",
       "publicationPrecision": "day",
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
         "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCdjxkkxjG1sNP1PRHEJr4rw",
       "channelTitle": "ゲームシップ / Mercy",
@@ -35130,10 +35774,10 @@
       "publishedAt": "2026-06-23",
       "publicationPrecision": "day",
       "publicationWindow": {
-        "earliest": "2026-06-16",
-        "latest": "2026-07-16",
-        "label": "4개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
+        "label": "5개월 전",
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCdjxkkxjG1sNP1PRHEJr4rw",
       "channelTitle": "ゲームシップ / Mercy",
@@ -35196,10 +35840,10 @@
       "publishedAt": "2026-06-19",
       "publicationPrecision": "day",
       "publicationWindow": {
-        "earliest": "2026-06-16",
-        "latest": "2026-07-16",
-        "label": "4개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
+        "label": "5개월 전",
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCdjxkkxjG1sNP1PRHEJr4rw",
       "channelTitle": "ゲームシップ / Mercy",
@@ -35366,10 +36010,10 @@
       "characterReleaseOrder": 28,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-06-16",
-        "latest": "2026-07-16",
-        "label": "4개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
+        "label": "5개월 전",
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCdjxkkxjG1sNP1PRHEJr4rw/videos",
@@ -35382,10 +36026,10 @@
       "publishedAt": "2026-07-01",
       "publicationPrecision": "day",
       "publicationWindow": {
-        "earliest": "2026-06-16",
-        "latest": "2026-07-16",
+        "earliest": "2026-06-28",
+        "latest": "2026-07-28",
         "label": "4개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCdjxkkxjG1sNP1PRHEJr4rw",
       "channelTitle": "ゲームシップ / Mercy",
@@ -35457,6 +36101,39 @@
           "id": "Fe6qUR_mwqY",
           "title": "노르마 캐릭터 플레이 「대웅나 가설」 | 젠레스 존 제로",
           "language": "ko"
+        }
+      ],
+      "characterId": "zenless-zone-zero:norma-hollowell",
+      "characterName": "노르마",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-07-08",
+      "characterReleaseOrder": 56,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
+      "id": "MRWWqNybYzY",
+      "title": "Norma Simplified Guide | ZZZ Made EZ",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelId": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelTitle": "The Sacred Spear",
+      "publishedAt": "2026-07-08T23:38:29-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT371S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "노르마의 연계 스킬, 강화 특수 스킬과 전투 운용",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=MRWWqNybYzY",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "MRWWqNybYzY",
+          "title": "Norma Simplified Guide | ZZZ Made EZ",
+          "language": "en"
         }
       ],
       "characterId": "zenless-zone-zero:norma-hollowell",
@@ -35732,10 +36409,10 @@
       "gameId": "granblue-relink",
       "publishedAt": "2026-06-05T02:58:16+00:00",
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
         "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCn_aYp-WejEzxkHvD_fYUGQ",
       "channelTitle": "Granblue Fantasy: Relink Official Channel",
@@ -35819,10 +36496,10 @@
       "gameId": "granblue-relink",
       "publishedAt": "2026-05-29T03:00:12+00:00",
       "publicationWindow": {
-        "earliest": "2026-05-16",
-        "latest": "2026-06-16",
+        "earliest": "2026-05-28",
+        "latest": "2026-06-28",
         "label": "5개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCn_aYp-WejEzxkHvD_fYUGQ",
       "channelTitle": "Granblue Fantasy: Relink Official Channel",
@@ -36149,10 +36826,10 @@
       "reviewedAt": "2026-11-13",
       "reviewedAfterCharacterRelease": true,
       "publicationWindow": {
-        "earliest": "2026-07-16",
-        "latest": "2026-08-16",
-        "label": "3개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-06-28",
+        "latest": "2026-07-28",
+        "label": "4개월 전",
+        "capturedAt": "2026-11-28"
       },
       "variants": [
         {
@@ -36339,10 +37016,10 @@
       "characterReleaseOrder": 91,
       "characterReleaseBasis": "글로벌 서비스 출시 순서 (기체별 구분)",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
-        "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
+        "label": "3개월 전",
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCDxOGM9TRLG9Qc0a_I6vP8A/videos",
@@ -36458,10 +37135,10 @@
       "characterReleaseOrder": 57,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-07-16",
-        "latest": "2026-08-16",
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
         "label": "3개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -36524,10 +37201,10 @@
       "title": "【鳴潮】｢穂穂｣  全モーション集 【Wuthering Waves】 Suisui all Moveset animation Gameplay",
       "publishedAt": "2026-09-03T15:40:47+00:00",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
+        "earliest": "2026-08-28",
+        "latest": "2026-09-28",
         "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCdjxkkxjG1sNP1PRHEJr4rw",
       "channelTitle": "ゲームシップ / Mercy",
@@ -36588,10 +37265,10 @@
       "characterReleaseOrder": 56,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-07-16",
-        "latest": "2026-08-16",
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
         "label": "3개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -36647,8 +37324,8 @@
       "duration": "PT828S",
       "referenceScope": "commentary-guide",
       "referenceCoverageNote": "야스민의 바야니 모드와 콤보 해설",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=zclm5B9jVys",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCSDpSvl-JfX4q9SemAyAQzg/videos",
       "reviewedAt": "2026-11-20",
       "reviewedAfterCharacterRelease": true,
       "requiresReleaseWindow": false,
@@ -36664,7 +37341,13 @@
       "characterKind": "character",
       "characterReleaseDate": "2026-08-03",
       "characterReleaseOrder": 31,
-      "characterReleaseBasis": "DLC 캐릭터 추가일"
+      "characterReleaseBasis": "DLC 캐릭터 추가일",
+      "publicationWindow": {
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
+        "label": "3개월 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "RHCkcsfozvs",
@@ -36822,10 +37505,10 @@
       "characterReleaseOrder": 58,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-09-16",
-        "latest": "2026-10-16",
+        "earliest": "2026-09-28",
+        "latest": "2026-10-28",
         "label": "1개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "requiresReleaseWindow": false
     },
@@ -36947,10 +37630,10 @@
       "characterReleaseOrder": 92,
       "characterReleaseBasis": "글로벌 서비스 출시 순서 (기체별 구분)",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
-        "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
+        "label": "3개월 전",
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCDxOGM9TRLG9Qc0a_I6vP8A/videos",
@@ -36961,10 +37644,10 @@
       "title": "Wuthering Waves — Qingxiao All Skill Showcase",
       "publishedAt": "",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
+        "earliest": "2026-08-28",
+        "latest": "2026-09-28",
         "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UCmzdQfQLJ-oCw6cT6IKoiLw",
       "channelTitle": "HAMMER GAMY",
@@ -37012,8 +37695,8 @@
       "type": "출시 전 공식 시연",
       "gameVerified": true,
       "referenceScope": "official-preview",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=WEqSCHN3Mv8",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCKbYYCynzC0rF3D-De16L5A/videos",
       "reviewedAt": "2026-11-17",
       "duration": "PT97S",
       "requiresReleaseWindow": false,
@@ -37029,7 +37712,13 @@
       "characterKind": "character",
       "characterReleaseDate": "2026-08-27",
       "characterReleaseOrder": 26,
-      "characterReleaseBasis": "글로벌 정식 서비스 클래스 추가일"
+      "characterReleaseBasis": "글로벌 정식 서비스 클래스 추가일",
+      "publicationWindow": {
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
+        "label": "3개월 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "Q0df04ut_R0",
@@ -37135,16 +37824,49 @@
       "referenceScope": "official-preview"
     },
     {
+      "id": "9JZBPJPMX9c",
+      "title": "Claret Simplified Guide | ZZZ Made EZ",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelId": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelTitle": "The Sacred Spear",
+      "publishedAt": "2026-09-11T04:09:12-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT519S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "클라렛의 해머 기본기, 피의 도끼 기술과 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=9JZBPJPMX9c",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "9JZBPJPMX9c",
+          "title": "Claret Simplified Guide | ZZZ Made EZ",
+          "language": "en"
+        }
+      ],
+      "characterId": "zenless-zone-zero:claret-flint",
+      "characterName": "클라렛",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-09-09",
+      "characterReleaseOrder": 59,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "_k_F9I4SJcw",
       "title": "Granblue Fantasy Versus: Rising – Id Character Guide",
       "description": "파괴는 멈출 수 없다! Id가 9월 17일 Granblue Fantasy Versus: Rising의 차기 DLC 캐릭터로 참전합니다. 이 캐릭터 가이드를 통해 내면의 드래곤을 깨워보세요!...",
       "gameId": "granblue-versus-rising",
       "publishedAt": "2026-09-16T01:56:08+00:00",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
+        "earliest": "2026-08-28",
+        "latest": "2026-09-28",
         "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "channelId": "UClgrS5WzqIn_0Ba4yly0edg",
       "channelTitle": "Cygames EN",
@@ -37240,10 +37962,10 @@
       "characterReleaseOrder": 93,
       "characterReleaseBasis": "글로벌 서비스 출시 순서 (기체별 구분)",
       "publicationWindow": {
-        "earliest": "2026-09-16",
-        "latest": "2026-10-16",
+        "earliest": "2026-09-28",
+        "latest": "2026-10-28",
         "label": "1개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCDxOGM9TRLG9Qc0a_I6vP8A/videos",
@@ -37313,10 +38035,10 @@
       "characterReleaseOrder": 94,
       "characterReleaseBasis": "글로벌 서비스 출시 순서 (기체별 구분)",
       "publicationWindow": {
-        "earliest": "2026-09-16",
-        "latest": "2026-10-16",
+        "earliest": "2026-09-28",
+        "latest": "2026-10-28",
         "label": "1개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCDxOGM9TRLG9Qc0a_I6vP8A/videos",
@@ -37374,8 +38096,8 @@
       "duration": "PT1000S",
       "referenceScope": "commentary-guide",
       "referenceCoverageNote": "레이븐의 기본 공격, 특수 기술 및 궁극기",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=1zQT28f3NKY",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCle_y2ZMOpiaj2GJvEeP2hA/videos",
       "reviewedAt": "2026-11-27",
       "reviewedAfterCharacterRelease": true,
       "localizedTitles": [
@@ -37394,7 +38116,13 @@
       "characterKind": "character",
       "characterReleaseDate": "2026-09-30",
       "characterReleaseOrder": 23,
-      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
+      "publicationWindow": {
+        "earliest": "2026-09-28",
+        "latest": "2026-10-28",
+        "label": "1개월 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "SZhPyIC89TA",
@@ -37717,15 +38445,48 @@
       "characterReleaseOrder": 24,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-10-12",
-        "latest": "2026-10-19",
-        "label": "4주 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-09-28",
+        "latest": "2026-10-28",
+        "label": "1개월 전",
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UC0042GfGERAl0AzXR0j8TPA/videos",
       "requiresReleaseWindow": false,
       "referenceScope": "official-preview"
+    },
+    {
+      "id": "cG4MZvGZ_Gg",
+      "title": "A0T1 Akane Rin Guide - Combos/Team Build/Mechanics Showcase!【Neverness To Everness】",
+      "gameId": "neverness-to-everness",
+      "sourceKind": "creator",
+      "sourceChannel": "UCkogArMePnl1g-XvL1EtL2w",
+      "channelId": "UCkogArMePnl1g-XvL1EtL2w",
+      "channelTitle": "Zeeebo",
+      "publishedAt": "2026-10-21T03:30:31-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT862S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "아카네 린의 기본 운용에 더한 콤보 시연과 입력 해설",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=cG4MZvGZ_Gg",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "cG4MZvGZ_Gg",
+          "title": "A0T1 Akane Rin Guide - Combos/Team Build/Mechanics Showcase!【Neverness To Everness】",
+          "language": "en"
+        }
+      ],
+      "characterId": "neverness-to-everness:akane-rin",
+      "characterName": "아카네 린",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-10-21",
+      "characterReleaseOrder": 24,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
     },
     {
       "id": "rmpkC-EYJds",
@@ -37742,8 +38503,8 @@
       "duration": "PT641S",
       "referenceScope": "commentary-guide",
       "referenceCoverageNote": "아카네 린의 전투 기술과 공격 연계",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=rmpkC-EYJds",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCv4PbJRpghyFoOBvPTXOdQw/videos",
       "reviewedAt": "2026-11-27",
       "reviewedAfterCharacterRelease": true,
       "requiresReleaseWindow": false,
@@ -37759,7 +38520,13 @@
       "characterKind": "character",
       "characterReleaseDate": "2026-10-21",
       "characterReleaseOrder": 24,
-      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
+      "publicationWindow": {
+        "earliest": "2026-09-28",
+        "latest": "2026-10-28",
+        "label": "1개월 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "QKNAlmj_X_0",
@@ -37786,10 +38553,10 @@
       "characterReleaseOrder": 61,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "publicationWindow": {
-        "earliest": "2026-10-11",
-        "latest": "2026-10-18",
-        "label": "4주 전",
-        "capturedAt": "2026-11-15"
+        "earliest": "2026-09-28",
+        "latest": "2026-10-28",
+        "label": "1개월 전",
+        "capturedAt": "2026-11-28"
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UCmry1hfaRHI_iTfxUMhC8mA/videos",
@@ -37969,16 +38736,50 @@
       "referenceScope": "official-preview",
       "reviewedAt": "2026-11-13",
       "publicationWindow": {
-        "earliest": "2026-11-05",
-        "latest": "2026-11-06",
-        "label": "9일 전",
-        "capturedAt": "2026-11-15"
+        "earliest": "2026-10-31",
+        "latest": "2026-11-07",
+        "label": "3주 전",
+        "capturedAt": "2026-11-28"
       },
       "variants": [
         {
           "id": "OcDcxORlzmY",
           "title": "세베리안 캐릭터 플레이 「감찰관은 어떻게 단련되었는가」 | 젠레스 존 제로",
           "language": "ko"
+        }
+      ],
+      "characterId": "zenless-zone-zero:severian-lowell",
+      "characterName": "세베리안",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-11-11",
+      "characterReleaseOrder": 62,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
+      "id": "HTbXWp55IUI",
+      "title": "Severian Simplified Guide | ZZZ Made EZ",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelId": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelTitle": "The Sacred Spear",
+      "publishedAt": "2026-11-12T00:28:05+00:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT504S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "세베리안의 기본 공격, 패링, 강화 특수 스킬과 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=HTbXWp55IUI",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "HTbXWp55IUI",
+          "title": "Severian Simplified Guide | ZZZ Made EZ",
+          "language": "en"
         }
       ],
       "characterId": "zenless-zone-zero:severian-lowell",
@@ -38006,10 +38807,10 @@
       "referenceScope": "official-preview",
       "reviewedAt": "2026-11-13",
       "publicationWindow": {
-        "earliest": "2026-11-04",
-        "latest": "2026-11-05",
-        "label": "11일 전",
-        "capturedAt": "2026-11-16"
+        "earliest": "2026-10-31",
+        "latest": "2026-11-07",
+        "label": "3주 전",
+        "capturedAt": "2026-11-28"
       },
       "variants": [
         {
@@ -38044,15 +38845,49 @@
       "reviewedAt": "2026-11-13",
       "publicationWindow": {
         "earliest": "2026-11-07",
-        "latest": "2026-11-08",
-        "label": "8일 전",
-        "capturedAt": "2026-11-16"
+        "latest": "2026-11-14",
+        "label": "2주 전",
+        "capturedAt": "2026-11-28"
       },
       "variants": [
         {
           "id": "jQfuUUFPf8s",
           "title": "공명자 전투 모션 | 릴리",
           "language": "ko"
+        }
+      ],
+      "characterId": "wuthering-waves:lily",
+      "characterName": "릴리",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-11-12",
+      "characterReleaseOrder": 61,
+      "characterReleaseBasis": "한국 / 글로벌 정식 출시"
+    },
+    {
+      "id": "JU2R1N-G-ps",
+      "title": "Wuthering Waves | Lily Skill Showcase 🌸 Slow Motion 4K",
+      "gameId": "wuthering-waves",
+      "sourceKind": "creator",
+      "sourceChannel": "UCxwrCovkfxtn-76Aad0DIdw",
+      "channelId": "UCxwrCovkfxtn-76Aad0DIdw",
+      "channelTitle": "YukyTsuki - Gaming Cutscene",
+      "publishedAt": "2026-12-02T19:33:40+00:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT361S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "릴리의 일부 스킬과 공격 모션을 슬로모션으로 시연",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=JU2R1N-G-ps",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "JU2R1N-G-ps",
+          "title": "Wuthering Waves | Lily Skill Showcase 🌸 Slow Motion 4K",
+          "language": ""
         }
       ],
       "characterId": "wuthering-waves:lily",
@@ -38105,8 +38940,8 @@
       "duration": "PT1970S",
       "referenceScope": "commentary-guide",
       "referenceCoverageNote": "케르 기본 공격, 배틀·연계 스킬 및 궁극기",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=7RmyLuXeftw",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCShVdeb9VPrUs-O_Nj2FXNA/videos",
       "reviewedAt": "2026-11-27",
       "reviewedAfterCharacterRelease": true,
       "requiresReleaseWindow": false,
@@ -38122,7 +38957,41 @@
       "characterKind": "character",
       "characterReleaseDate": "2026-11-25",
       "characterReleaseOrder": null,
-      "characterReleaseBasis": "1.7 버전 정식 출시일"
+      "characterReleaseBasis": "1.7 버전 정식 출시일",
+      "publicationWindow": {
+        "earliest": "2026-11-25",
+        "latest": "2026-11-26",
+        "label": "2일 전",
+        "capturedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "4ttdcxb97n0",
+      "title": "로빈 캐릭터 플레이 「막간 비행」 | 젠레스 존 제로",
+      "publishedAt": "2026-11-30T04:00:01+00:00",
+      "channelTitle": "젠레스 존 제로",
+      "channelId": "UCmry1hfaRHI_iTfxUMhC8mA",
+      "gameId": "zenless-zone-zero",
+      "language": "ko",
+      "type": "출시 전 공식 시연",
+      "sourceChannel": "@ZZZ_KO",
+      "sourceKind": "official",
+      "gameVerified": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "4ttdcxb97n0",
+          "title": "로빈 캐릭터 플레이 「막간 비행」 | 젠레스 존 제로",
+          "language": "ko"
+        }
+      ],
+      "characterId": "zenless-zone-zero:robin",
+      "characterName": "로빈",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-12-02",
+      "characterReleaseOrder": null,
+      "characterReleaseBasis": "3.4 버전 정식 출시일",
+      "referenceScope": "official-preview"
     },
     {
       "id": "ZNf4RekyVJ8",
@@ -38149,8 +39018,16 @@
       "characterKind": "character",
       "characterReleaseDate": "2026-12-02",
       "characterReleaseOrder": null,
-      "characterReleaseBasis": "3.4 버전 출시 예정",
-      "referenceScope": "official-preview"
+      "characterReleaseBasis": "3.4 버전 정식 출시일",
+      "referenceScope": "official-preview",
+      "publicationWindow": {
+        "earliest": "2026-11-24",
+        "latest": "2026-11-25",
+        "label": "3일 전",
+        "capturedAt": "2026-11-28"
+      },
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCmry1hfaRHI_iTfxUMhC8mA/videos"
     },
     {
       "id": "ex-JoebggiE",
@@ -38177,8 +39054,16 @@
       "characterKind": "character",
       "characterReleaseDate": "2026-12-02",
       "characterReleaseOrder": null,
-      "characterReleaseBasis": "1.5 후반 출시 예정",
-      "referenceScope": "official-preview"
+      "characterReleaseBasis": "1.5 후반 정식 출시일",
+      "referenceScope": "official-preview",
+      "publicationWindow": {
+        "earliest": "2026-11-25",
+        "latest": "2026-11-26",
+        "label": "2일 전",
+        "capturedAt": "2026-11-28"
+      },
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UC0042GfGERAl0AzXR0j8TPA/videos"
     },
     {
       "id": "dxJ3dfWjby8",
@@ -38649,8 +39534,8 @@
       "duration": "PT1850S",
       "referenceScope": "commentary-guide",
       "referenceCoverageNote": "검은사막 PC 각성 자이언트의 기본·숙련 콤보",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=G0zK9ASmLrE",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCbxPP6522NWKzXX9E-Tg-Vw/videos",
       "reviewedAt": "2026-11-27",
       "reviewedAfterCharacterRelease": true,
       "requiresReleaseWindow": false,
@@ -38666,7 +39551,13 @@
       "characterKind": "character",
       "characterReleaseDate": null,
       "characterReleaseOrder": 4,
-      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인",
+      "publicationWindow": {
+        "earliest": "2026-07-28",
+        "latest": "2026-08-28",
+        "label": "3개월 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "1lM3l75lH90",
@@ -38908,8 +39799,8 @@
       "duration": "PT1041S",
       "referenceScope": "commentary-guide",
       "referenceCoverageNote": "검은사막 PC 전승 무사의 이동 기술 및 공격 연계",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=9sPk-DPTWf0",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCYynGWFMmfYIASLXA6Pys0w/videos",
       "reviewedAt": "2026-11-27",
       "reviewedAfterCharacterRelease": true,
       "requiresReleaseWindow": false,
@@ -38925,7 +39816,13 @@
       "characterKind": "character",
       "characterReleaseDate": null,
       "characterReleaseOrder": 6,
-      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인",
+      "publicationWindow": {
+        "earliest": "2026-09-28",
+        "latest": "2026-10-28",
+        "label": "1개월 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "sUYYhJLwgnw",
@@ -38942,8 +39839,8 @@
       "duration": "PT957S",
       "referenceScope": "commentary-guide",
       "referenceCoverageNote": "검은사막 PC 각성 무사의 이동 기술 및 공격 연계",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=sUYYhJLwgnw",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCYynGWFMmfYIASLXA6Pys0w/videos",
       "reviewedAt": "2026-11-27",
       "reviewedAfterCharacterRelease": true,
       "requiresReleaseWindow": false,
@@ -38959,7 +39856,13 @@
       "characterKind": "character",
       "characterReleaseDate": null,
       "characterReleaseOrder": 6,
-      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인",
+      "publicationWindow": {
+        "earliest": "2026-09-28",
+        "latest": "2026-10-28",
+        "label": "1개월 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "jscUC_beL2k",
@@ -39514,6 +40417,39 @@
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
+      "id": "F6FEy0hcxPc",
+      "title": "각성 위자드 간단 가이드 영상! [특화는 고정댓글을 참고해주세요~]",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UC_dz1SBI2RTWGs4muFT4LpA",
+      "channelId": "UC_dz1SBI2RTWGs4muFT4LpA",
+      "channelTitle": "토친",
+      "publishedAt": "2025-04-21T01:45:00-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT333S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 각성 위자드의 핵심 기술과 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=F6FEy0hcxPc",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "F6FEy0hcxPc",
+          "title": "각성 위자드 간단 가이드 영상! [특화는 고정댓글을 참고해주세요~]",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:28",
+      "characterName": "위자드",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 11,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
       "id": "LD6H492nlw0",
       "title": "[검은사막] 위치 각성 전투 영상",
       "localizedTitles": [
@@ -39607,6 +40543,72 @@
       "characterKind": "character",
       "characterReleaseDate": null,
       "characterReleaseOrder": 12,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "8iMqmJqDv8w",
+      "title": "검은사막 전승 위치 스킬콤보,특화",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCLvLZG3HOJAqhG3vHxpC1CA",
+      "channelId": "UCLvLZG3HOJAqhG3vHxpC1CA",
+      "channelTitle": "니드원게임즈",
+      "publishedAt": "2025-12-19T23:16:37-08:00",
+      "language": "ko",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT97S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "검은사막 PC 전승 위치의 대표 스킬 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=8iMqmJqDv8w",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "8iMqmJqDv8w",
+          "title": "검은사막 전승 위치 스킬콤보,특화",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:31",
+      "characterName": "위치",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 12,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "weF3_wWgKcs",
+      "title": "[검은사막] - 각성 닥나만큼 좋아졌다! 전승 다크나이트 콤보, 특화",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCFQ-3VuzA_R8VnhYKderq0Q",
+      "channelId": "UCFQ-3VuzA_R8VnhYKderq0Q",
+      "channelTitle": "에그밥TV",
+      "publishedAt": "2025-04-28T04:41:55-07:00",
+      "language": "ko",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT380S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "검은사막 PC 전승 다크나이트의 스킬 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=weF3_wWgKcs",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "weF3_wWgKcs",
+          "title": "[검은사막] - 각성 닥나만큼 좋아졌다! 전승 다크나이트 콤보, 특화",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:27",
+      "characterName": "다크나이트",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 13,
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
@@ -39802,6 +40804,39 @@
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
+      "id": "rj5zNhCitAU",
+      "title": "[BDO] 격투가, 전승&각성 심연스킬 포함 PVE 극딜 콤보",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCMCiBEvVS06Jf5RtK-wiY1w",
+      "channelId": "UCMCiBEvVS06Jf5RtK-wiY1w",
+      "channelTitle": "벙라",
+      "publishedAt": "2022-10-31T21:35:27-07:00",
+      "language": "ko",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT443S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "검은사막 PC 전승·각성 격투가의 PvE 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=rj5zNhCitAU",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "rj5zNhCitAU",
+          "title": "[BDO] 격투가, 전승&각성 심연스킬 포함 PVE 극딜 콤보",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:19",
+      "characterName": "격투가",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 14,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
       "id": "uNXOlOdXkfY",
       "title": "[검은사막] 미스틱 각성 전투 영상",
       "localizedTitles": [
@@ -39887,6 +40922,72 @@
         {
           "id": "lkJc-Oj4OHY",
           "title": "[검은사막] 미스틱 전투 영상",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:23",
+      "characterName": "미스틱",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 15,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "Ln29FwvkaIw",
+      "title": "【검은사막】각성 미스틱 | PVE 가이드 | Awakening Mystic | PVE Guide",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelId": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelTitle": "얌비얌 YamBiYam",
+      "publishedAt": "2025-08-12T10:17:31-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1423S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 각성 미스틱의 주력 공격·이동 및 스킬 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=Ln29FwvkaIw",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "Ln29FwvkaIw",
+          "title": "【검은사막】각성 미스틱 | PVE 가이드 | Awakening Mystic | PVE Guide",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:23",
+      "characterName": "미스틱",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 15,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "o8uiSUNWme4",
+      "title": "【검은사막】전승 미스틱 | PVE 가이드 | Succession Mystic | PVE Guide",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelId": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelTitle": "얌비얌 YamBiYam",
+      "publishedAt": "2025-08-03T19:31:06-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1089S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 전승 미스틱의 이동·공격 기술과 3조각 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=o8uiSUNWme4",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "o8uiSUNWme4",
+          "title": "【검은사막】전승 미스틱 | PVE 가이드 | Succession Mystic | PVE Guide",
           "language": "ko"
         }
       ],
@@ -39994,6 +41095,39 @@
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
+      "id": "EaqCGNv5mKE",
+      "title": "검은사막(BDO) 각성 란 사냥(PVE) 콤보 가이드.",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCYynGWFMmfYIASLXA6Pys0w",
+      "channelId": "UCYynGWFMmfYIASLXA6Pys0w",
+      "channelTitle": "KIMO키모",
+      "publishedAt": "2026-05-12T03:00:18-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT873S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 각성 란의 기술·이동·공격 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=EaqCGNv5mKE",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "EaqCGNv5mKE",
+          "title": "검은사막(BDO) 각성 란 사냥(PVE) 콤보 가이드.",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:11",
+      "characterName": "란",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 16,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
       "id": "9o_Hem4s3hk",
       "title": "[검은사막] 아처 전투 영상",
       "localizedTitles": [
@@ -40047,6 +41181,39 @@
         {
           "id": "nrG2GQCD0tc",
           "title": "[검은사막] 아처 주요 각성 기술 개방 영상",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:29",
+      "characterName": "아처",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 17,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "de9TO3-D4lg",
+      "title": "9월 밸패 이후 아처, 얼마나 좋아졌나? [콤보랑 특화도 있어용~]",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UC_dz1SBI2RTWGs4muFT4LpA",
+      "channelId": "UC_dz1SBI2RTWGs4muFT4LpA",
+      "channelTitle": "토친",
+      "publishedAt": "2026-10-06T01:15:34-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT561S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 아처의 패치 후 스킬 콤보와 실전 적용",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=de9TO3-D4lg",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "de9TO3-D4lg",
+          "title": "9월 밸패 이후 아처, 얼마나 좋아졌나? [콤보랑 특화도 있어용~]",
           "language": "ko"
         }
       ],
@@ -40941,10 +42108,10 @@
       "verificationSource": "https://www.youtube.com/channel/UCVS0xBpOtXBAl12rdG67-OQ/videos",
       "duration": "PT66S",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
+        "earliest": "2026-08-28",
+        "latest": "2026-09-28",
         "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "gameVerified": true,
       "requiresReleaseWindow": false,
@@ -41077,10 +42244,10 @@
       "verificationSource": "https://www.youtube.com/channel/UCVS0xBpOtXBAl12rdG67-OQ/videos",
       "duration": "PT73S",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
+        "earliest": "2026-08-28",
+        "latest": "2026-09-28",
         "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "gameVerified": true,
       "requiresReleaseWindow": false,
@@ -41117,10 +42284,10 @@
       "verificationSource": "https://www.youtube.com/channel/UCVS0xBpOtXBAl12rdG67-OQ/videos",
       "duration": "PT58S",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
+        "earliest": "2026-08-28",
+        "latest": "2026-09-28",
         "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "gameVerified": true,
       "requiresReleaseWindow": false,
@@ -41157,10 +42324,10 @@
       "verificationSource": "https://www.youtube.com/channel/UCVS0xBpOtXBAl12rdG67-OQ/videos",
       "duration": "PT70S",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
+        "earliest": "2026-08-28",
+        "latest": "2026-09-28",
         "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "gameVerified": true,
       "requiresReleaseWindow": false,
@@ -41197,10 +42364,10 @@
       "verificationSource": "https://www.youtube.com/channel/UCVS0xBpOtXBAl12rdG67-OQ/videos",
       "duration": "PT71S",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
+        "earliest": "2026-08-28",
+        "latest": "2026-09-28",
         "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "gameVerified": true,
       "requiresReleaseWindow": false,
@@ -41269,10 +42436,10 @@
       "verificationSource": "https://www.youtube.com/channel/UCVS0xBpOtXBAl12rdG67-OQ/videos",
       "duration": "PT71S",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
+        "earliest": "2026-08-28",
+        "latest": "2026-09-28",
         "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "gameVerified": true,
       "requiresReleaseWindow": false,
@@ -41341,10 +42508,10 @@
       "verificationSource": "https://www.youtube.com/channel/UCVS0xBpOtXBAl12rdG67-OQ/videos",
       "duration": "PT66S",
       "publicationWindow": {
-        "earliest": "2026-08-16",
-        "latest": "2026-09-16",
+        "earliest": "2026-08-28",
+        "latest": "2026-09-28",
         "label": "2개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "gameVerified": true,
       "requiresReleaseWindow": false,
@@ -41503,8 +42670,8 @@
       "duration": "PT943S",
       "referenceScope": "commentary-guide",
       "referenceCoverageNote": "피오나 검·방패 스킬과 공격 연계",
-      "verification": "public-watch-page",
-      "verificationSource": "https://www.youtube.com/watch?v=rgaOqGm-fio",
+      "verification": "public-channel-videos",
+      "verificationSource": "https://www.youtube.com/channel/UCaMloZVFJEML46Zlw7g0FIw/videos",
       "reviewedAt": "2026-11-20",
       "reviewedAfterCharacterRelease": true,
       "requiresReleaseWindow": false,
@@ -41520,7 +42687,13 @@
       "characterKind": "character",
       "characterReleaseDate": null,
       "characterReleaseOrder": 2,
-      "characterReleaseBasis": "공식 신규 캐릭터 추가 순서 · 일자 미확인"
+      "characterReleaseBasis": "공식 신규 캐릭터 추가 순서 · 일자 미확인",
+      "publicationWindow": {
+        "earliest": "2023-11-28",
+        "latest": "2024-11-28",
+        "label": "2년 전",
+        "capturedAt": "2026-11-28"
+      }
     },
     {
       "id": "GCDnaoZQKeM",
@@ -41768,6 +42941,39 @@
         {
           "id": "IK1zo2h8Rmk",
           "title": "[마비노기 영웅전] 린 2차 무기 블뤼테 플레이 영상",
+          "language": "ko"
+        }
+      ],
+      "characterId": "vindictus:lynn",
+      "characterName": "린",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 8,
+      "characterReleaseBasis": "공식 신규 캐릭터 추가 순서 · 일자 미확인"
+    },
+    {
+      "id": "wkmCg8tlb2o",
+      "title": "우산린(블뤼테 린) 왕초보 부터 숙련까지 공략 가이드 영상",
+      "gameId": "vindictus",
+      "sourceKind": "creator",
+      "sourceChannel": "UCgUmWCozL0YigSqgDlR6PXA",
+      "channelId": "UCgUmWCozL0YigSqgDlR6PXA",
+      "channelTitle": "소쿠",
+      "publishedAt": "2023-10-10T11:17:37-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1409S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "블뤼테 린의 스매시·회피·액티브, 내화와 외화 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=wkmCg8tlb2o",
+      "reviewedAt": "2026-12-04",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "wkmCg8tlb2o",
+          "title": "우산린(블뤼테 린) 왕초보 부터 숙련까지 공략 가이드 영상",
           "language": "ko"
         }
       ],
@@ -42405,10 +43611,10 @@
       "verificationSource": "https://www.youtube.com/channel/UCfLOzdFTZksoIjNpfjPOcPg/videos",
       "officialPage": "https://heroes.nexon.com/guide/character?cNum=27",
       "publicationWindow": {
-        "earliest": "2025-12-16",
-        "latest": "2026-01-16",
+        "earliest": "2025-12-28",
+        "latest": "2026-01-28",
         "label": "10개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "gameVerified": true,
       "requiresReleaseWindow": false,
@@ -42445,10 +43651,10 @@
       "verificationSource": "https://www.youtube.com/channel/UCfLOzdFTZksoIjNpfjPOcPg/videos",
       "officialPage": "https://heroes.nexon.com/guide/character?cNum=28",
       "publicationWindow": {
-        "earliest": "2026-06-16",
-        "latest": "2026-07-16",
+        "earliest": "2026-06-28",
+        "latest": "2026-07-28",
         "label": "4개월 전",
-        "capturedAt": "2026-11-16"
+        "capturedAt": "2026-11-28"
       },
       "gameVerified": true,
       "requiresReleaseWindow": false,

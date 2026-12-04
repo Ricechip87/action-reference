@@ -13821,8 +13821,8 @@
         "Exe"
       ],
       "releaseDate": "2026-12-02",
-      "releaseBasis": "1.5 후반 출시 예정",
-      "source": "https://www.gamespress.com/zh-CN/NTE-Version-15-Once-Upon-a-Glitched-Call-Brings-a-New-Mystery-to-Hethe"
+      "releaseBasis": "1.5 후반 정식 출시일",
+      "source": "https://nte.perfectworld.com/en/article/news/gamenews/20261201/265321.html"
     },
     {
       "id": "zenless-zone-zero:sunbringer",
@@ -13833,8 +13833,22 @@
         "Sunbringer"
       ],
       "releaseDate": "2026-12-02",
-      "releaseBasis": "3.4 버전 출시 예정",
-      "source": "https://zenless.hoyoverse.com/ko-kr/news/167400?lang=ko-kr"
+      "releaseBasis": "3.4 버전 정식 출시일",
+      "source": "https://zenless.hoyoverse.com/ko-kr/news/167562?catchSpider=1"
+    },
+    {
+      "id": "zenless-zone-zero:robin",
+      "gameId": "zenless-zone-zero",
+      "name": "로빈",
+      "aliases": [
+        "로빈",
+        "Robin",
+        "ロビン",
+        "知更鸟"
+      ],
+      "releaseDate": "2026-12-02",
+      "releaseBasis": "3.4 버전 정식 출시일",
+      "source": "https://zenless.hoyoverse.com/ko-kr/news/167562?catchSpider=1"
     }
   ]
 }
