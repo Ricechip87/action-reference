@@ -457,7 +457,8 @@
           "approvedVideoIds": [
             "9IroYJeoAIU",
             "v3ThmosYM70",
-            "JU2R1N-G-ps"
+            "JU2R1N-G-ps",
+            "tREclpJOhso"
           ],
           "strictContentExclusions": true
         },
@@ -1113,6 +1114,38 @@
             "테스트 서버",
             "합본"
           ]
+        },
+        {
+          "channel": "UCuDGCvVSfkE2_bfkFQK0ZrQ",
+          "name": "frenchtutor_",
+          "enabled": true,
+          "approvedOnly": true,
+          "approvedVideoIds": [
+            "iiQ7piumNwc"
+          ],
+          "requireCharacterMatch": true,
+          "titleGameRequired": true,
+          "strictContentExclusions": true,
+          "excludeKeywords": [
+            "CBT",
+            "Closed Beta",
+            "Open Beta",
+            "Alpha Test",
+            "Beta Test",
+            "Beta Gameplay",
+            "Test Server",
+            "Private Server",
+            "Leaked",
+            "Leak Footage",
+            "Modded",
+            "All Characters",
+            "All Classes",
+            "All Weapons",
+            "Compilation",
+            "유출",
+            "테스트 서버",
+            "합본"
+          ]
         }
       ],
       "releaseDate": "2024-05-23"
@@ -1242,7 +1275,8 @@
             "UYO69igXqf8",
             "MRWWqNybYzY",
             "9JZBPJPMX9c",
-            "HTbXWp55IUI"
+            "HTbXWp55IUI",
+            "jZsRCzXaTTY"
           ]
         },
         {
@@ -1741,6 +1775,102 @@
           "approvedOnly": true,
           "approvedVideoIds": [
             "7xV26XkCqRw"
+          ],
+          "requireCharacterMatch": true,
+          "titleGameRequired": true,
+          "strictContentExclusions": true,
+          "excludeKeywords": [
+            "CBT",
+            "Closed Beta",
+            "Open Beta",
+            "Alpha Test",
+            "Beta Test",
+            "Beta Gameplay",
+            "Test Server",
+            "Private Server",
+            "Leaked",
+            "Leak Footage",
+            "Modded",
+            "All Characters",
+            "All Classes",
+            "All Weapons",
+            "Compilation",
+            "유출",
+            "테스트 서버",
+            "합본"
+          ]
+        },
+        {
+          "channel": "UClrzmGoGli07wKzWdfaN-lA",
+          "name": "Antenna",
+          "enabled": true,
+          "approvedOnly": true,
+          "approvedVideoIds": [
+            "eYsKl_9hSXI"
+          ],
+          "requireCharacterMatch": true,
+          "titleGameRequired": true,
+          "strictContentExclusions": true,
+          "excludeKeywords": [
+            "CBT",
+            "Closed Beta",
+            "Open Beta",
+            "Alpha Test",
+            "Beta Test",
+            "Beta Gameplay",
+            "Test Server",
+            "Private Server",
+            "Leaked",
+            "Leak Footage",
+            "Modded",
+            "All Characters",
+            "All Classes",
+            "All Weapons",
+            "Compilation",
+            "유출",
+            "테스트 서버",
+            "합본"
+          ]
+        },
+        {
+          "channel": "UCPrWbzHy_KtrXDMfdN6QYzQ",
+          "name": "MrEzioArt",
+          "enabled": true,
+          "approvedOnly": true,
+          "approvedVideoIds": [
+            "ytMCWVD-_RY"
+          ],
+          "requireCharacterMatch": true,
+          "titleGameRequired": true,
+          "strictContentExclusions": true,
+          "excludeKeywords": [
+            "CBT",
+            "Closed Beta",
+            "Open Beta",
+            "Alpha Test",
+            "Beta Test",
+            "Beta Gameplay",
+            "Test Server",
+            "Private Server",
+            "Leaked",
+            "Leak Footage",
+            "Modded",
+            "All Characters",
+            "All Classes",
+            "All Weapons",
+            "Compilation",
+            "유출",
+            "테스트 서버",
+            "합본"
+          ]
+        },
+        {
+          "channel": "UCuy87CYImQp-rgOEYFF74cg",
+          "name": "Clearing Skies Vtuber",
+          "enabled": true,
+          "approvedOnly": true,
+          "approvedVideoIds": [
+            "YWqJsuABres"
           ],
           "requireCharacterMatch": true,
           "titleGameRequired": true,
@@ -3784,7 +3914,42 @@
             "MbN3eUM49yg",
             "aAsVDARrdXo",
             "IFaYRdIcytI",
-            "ONhqZeCIPUM"
+            "ONhqZeCIPUM",
+            "1xZcHWojP-4",
+            "V6vgVj03G8s",
+            "1sFfsoeeDpk"
+          ],
+          "requireCharacterMatch": true,
+          "titleGameRequired": true,
+          "strictContentExclusions": true,
+          "excludeKeywords": [
+            "CBT",
+            "Closed Beta",
+            "Open Beta",
+            "Alpha Test",
+            "Beta Test",
+            "Beta Gameplay",
+            "Test Server",
+            "Private Server",
+            "Leaked",
+            "Leak Footage",
+            "Modded",
+            "All Characters",
+            "All Classes",
+            "All Weapons",
+            "Compilation",
+            "유출",
+            "테스트 서버",
+            "합본"
+          ]
+        },
+        {
+          "channel": "UCfU17Z-yzGO41YB8KcfVLhg",
+          "name": "VitreousGacha",
+          "enabled": true,
+          "approvedOnly": true,
+          "approvedVideoIds": [
+            "jVy2LhFhnEY"
           ],
           "requireCharacterMatch": true,
           "titleGameRequired": true,
@@ -4788,6 +4953,70 @@
             "테스트 서버",
             "합본"
           ]
+        },
+        {
+          "channel": "UCBsaAmsTc8iubk0LTd-g_CQ",
+          "name": "루코탄",
+          "enabled": true,
+          "approvedOnly": true,
+          "approvedVideoIds": [
+            "bvLIkwkOdiw"
+          ],
+          "requireCharacterMatch": true,
+          "titleGameRequired": true,
+          "strictContentExclusions": true,
+          "excludeKeywords": [
+            "CBT",
+            "Closed Beta",
+            "Open Beta",
+            "Alpha Test",
+            "Beta Test",
+            "Beta Gameplay",
+            "Test Server",
+            "Private Server",
+            "Leaked",
+            "Leak Footage",
+            "Modded",
+            "All Characters",
+            "All Classes",
+            "All Weapons",
+            "Compilation",
+            "유출",
+            "테스트 서버",
+            "합본"
+          ]
+        },
+        {
+          "channel": "UCWQtjszt6rdG1cJK84-pZXw",
+          "name": "영웅",
+          "enabled": true,
+          "approvedOnly": true,
+          "approvedVideoIds": [
+            "8PXnCxzlblU"
+          ],
+          "requireCharacterMatch": true,
+          "titleGameRequired": true,
+          "strictContentExclusions": true,
+          "excludeKeywords": [
+            "CBT",
+            "Closed Beta",
+            "Open Beta",
+            "Alpha Test",
+            "Beta Test",
+            "Beta Gameplay",
+            "Test Server",
+            "Private Server",
+            "Leaked",
+            "Leak Footage",
+            "Modded",
+            "All Characters",
+            "All Classes",
+            "All Weapons",
+            "Compilation",
+            "유출",
+            "테스트 서버",
+            "합본"
+          ]
         }
       ],
       "releaseDate": "2010-01-21",
@@ -5192,7 +5421,10 @@
           "approvedVideoIds": [
             "G0zK9ASmLrE",
             "Ln29FwvkaIw",
-            "o8uiSUNWme4"
+            "o8uiSUNWme4",
+            "-ZX-8ZNql7Y",
+            "70FDdxEbo2o",
+            "4udDDXQRIKM"
           ],
           "requireCharacterMatch": true,
           "titleGameRequired": true,
@@ -5226,7 +5458,9 @@
           "approvedVideoIds": [
             "sUYYhJLwgnw",
             "9sPk-DPTWf0",
-            "EaqCGNv5mKE"
+            "EaqCGNv5mKE",
+            "NA77c3sXTJg",
+            "3HXN84Si514"
           ],
           "requireCharacterMatch": true,
           "titleGameRequired": true,
@@ -5292,7 +5526,8 @@
           "approvedVideoIds": [
             "KOXIzCG5Jos",
             "F6FEy0hcxPc",
-            "de9TO3-D4lg"
+            "de9TO3-D4lg",
+            "-yzmtj4hAAk"
           ],
           "requireCharacterMatch": true,
           "titleGameRequired": true,
@@ -5356,7 +5591,8 @@
           "enabled": true,
           "approvedOnly": true,
           "approvedVideoIds": [
-            "weF3_wWgKcs"
+            "weF3_wWgKcs",
+            "wgXtKf3xpto"
           ],
           "requireCharacterMatch": true,
           "titleGameRequired": true,
@@ -5389,6 +5625,70 @@
           "approvedOnly": true,
           "approvedVideoIds": [
             "rj5zNhCitAU"
+          ],
+          "requireCharacterMatch": true,
+          "titleGameRequired": true,
+          "strictContentExclusions": true,
+          "excludeKeywords": [
+            "CBT",
+            "Closed Beta",
+            "Open Beta",
+            "Alpha Test",
+            "Beta Test",
+            "Beta Gameplay",
+            "Test Server",
+            "Private Server",
+            "Leaked",
+            "Leak Footage",
+            "Modded",
+            "All Characters",
+            "All Classes",
+            "All Weapons",
+            "Compilation",
+            "유출",
+            "테스트 서버",
+            "합본"
+          ]
+        },
+        {
+          "channel": "UCZMaCV1r13AFeH5ojK3m6VQ",
+          "name": "애기앙마",
+          "enabled": true,
+          "approvedOnly": true,
+          "approvedVideoIds": [
+            "hRWW_-UOJfI"
+          ],
+          "requireCharacterMatch": true,
+          "titleGameRequired": true,
+          "strictContentExclusions": true,
+          "excludeKeywords": [
+            "CBT",
+            "Closed Beta",
+            "Open Beta",
+            "Alpha Test",
+            "Beta Test",
+            "Beta Gameplay",
+            "Test Server",
+            "Private Server",
+            "Leaked",
+            "Leak Footage",
+            "Modded",
+            "All Characters",
+            "All Classes",
+            "All Weapons",
+            "Compilation",
+            "유출",
+            "테스트 서버",
+            "합본"
+          ]
+        },
+        {
+          "channel": "UCI_ldQ0hOouubzM4TQab8Sw",
+          "name": "쿠이루",
+          "enabled": true,
+          "approvedOnly": true,
+          "approvedVideoIds": [
+            "tIsseWK5Ykg"
           ],
           "requireCharacterMatch": true,
           "titleGameRequired": true,
@@ -6271,7 +6571,8 @@
           "enabled": true,
           "approvedOnly": true,
           "approvedVideoIds": [
-            "RzanmZeU8L0"
+            "RzanmZeU8L0",
+            "1iJIDdYsiwk"
           ],
           "includeKeywords": [],
           "strictContentExclusions": true,
@@ -6566,7 +6867,9 @@
             "oonNl_QIKfY",
             "M2H5COTWu_g",
             "qcNGSBOS1yA",
-            "9dgUhI0qm9s"
+            "9dgUhI0qm9s",
+            "XYEqCywkr-I",
+            "RnEBgOeP_0k"
           ],
           "includeKeywords": [],
           "strictContentExclusions": true,
@@ -7369,6 +7672,38 @@
             "compilation",
             "Global Labs",
             "Global Lab"
+          ]
+        },
+        {
+          "channel": "UCG8wOav28pu6mT9NXRlWohw",
+          "name": "Team Darkside",
+          "enabled": true,
+          "approvedOnly": true,
+          "approvedVideoIds": [
+            "EJYJkgoJmHw"
+          ],
+          "requireCharacterMatch": true,
+          "titleGameRequired": true,
+          "strictContentExclusions": true,
+          "excludeKeywords": [
+            "CBT",
+            "Closed Beta",
+            "Open Beta",
+            "Alpha Test",
+            "Beta Test",
+            "Beta Gameplay",
+            "Test Server",
+            "Private Server",
+            "Leaked",
+            "Leak Footage",
+            "Modded",
+            "All Characters",
+            "All Classes",
+            "All Weapons",
+            "Compilation",
+            "유출",
+            "테스트 서버",
+            "합본"
           ]
         }
       ],

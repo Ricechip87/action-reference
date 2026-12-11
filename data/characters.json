@@ -13849,6 +13849,31 @@
       "releaseDate": "2026-12-02",
       "releaseBasis": "3.4 버전 정식 출시일",
       "source": "https://zenless.hoyoverse.com/ko-kr/news/167562?catchSpider=1"
+    },
+    {
+      "id": "neverness-to-everness:nitsa",
+      "gameId": "neverness-to-everness",
+      "name": "니샤",
+      "aliases": [
+        "니샤",
+        "Nitsa",
+        "ニーシャ"
+      ],
+      "releaseDate": "2026-12-23",
+      "releaseBasis": "1.6 버전 전반 출시 예정",
+      "source": "https://www.youtube.com/watch?v=t9OeVIBZtuI"
+    },
+    {
+      "id": "punishing-gray-raven:chaos",
+      "gameId": "punishing-gray-raven",
+      "name": "카오스",
+      "aliases": [
+        "카오스",
+        "Chaos"
+      ],
+      "releaseDate": "2026-12-17",
+      "releaseBasis": "7주년 버전 출시 예정",
+      "source": "https://x.com/grayraven_kr/status/2130135279151239578"
     }
   ]
 }

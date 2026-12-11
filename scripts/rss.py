@@ -106,6 +106,12 @@ def merge_previous(current,previous,jobs):
                 if fresh.get('gameId')==old.get('gameId') and fresh.get('sourceKind','official')==old.get('sourceKind','official'):
                     output[index]={**old,**fresh}
                     if old.get('reviewedAt') and old.get('referenceScope'):output[index]['referenceScope']=old['referenceScope']
+                    archived_variants=old.get('variants') or []
+                    if old.get('reviewedAt') and len(archived_variants)>1:
+                        verified_variants={variant['id']:variant for variant in archived_variants}
+                        verified_variants.update((variant['id'],variant) for variant in fresh.get('variants',[]))
+                        output[index]['variants']=list(verified_variants.values())
+
                     if not fresh.get('publishedAt') and old.get('publishedAt'):output[index]['publishedAt']=old['publishedAt']
                     if not fresh.get('language') and old.get('language'):output[index]['language']=old['language']
     return output

@@ -75,6 +75,17 @@ class FeedTests(unittest.TestCase):
         self.assertEqual(merged['referenceScope'],'basic-attacks')
         self.assertEqual(merged['localizedTitles'],old['localizedTitles'])
         self.assertEqual(merged['language'],'ko')
+
+    def test_archive_adds_verified_language_variants_to_published_video(self):
+        rule={'id':'nte','channelSpecific':True}
+        korean={'id':'abcdefghijk','title':'캐릭터 쇼케이스','language':'ko'}
+        english={'id':'lmnopqrstuv','title':'Character Showcase','language':'en'}
+        row={**korean,'gameId':'nte','sourceChannel':'@official'}
+        published={**row,'variants':[korean]}
+        archive={**row,'variants':[korean,english],'reviewedAt':'2026-12-11'}
+        merged=merge_previous([row],[published,archive],[(rule,'@official')])[0]
+        self.assertEqual(merged['variants'],[korean,english])
+
     def test_relative_upload_window_is_conservative_and_never_an_exact_date(self):
         self.assertEqual(publication_window('3주 전',dt.date(2026,10,30))['earliest'],'2026-10-02')
         self.assertEqual(publication_window('5 months ago',dt.date(2026,10,30))['earliest'],'2026-04-30')

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:04:54.838947+00:00",
+  "updatedAt": "2026-12-11T11:01:32.684489+00:00",
   "source": "rss",
   "channels": [
     {
@@ -36,7 +36,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 0
+      "matchedCount": 2
     },
     {
       "gameId": "wuthering-waves",
@@ -135,7 +135,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 0
+      "matchedCount": 1
     },
     {
       "gameId": "wuthering-waves",
@@ -239,6 +239,15 @@
     {
       "gameId": "wuthering-waves",
       "channel": "UCmieU1xWtoXrUy7tm0JkcMQ",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
+      "gameId": "wuthering-waves",
+      "channel": "UCuDGCvVSfkE2_bfkFQK0ZrQ",
       "ok": true,
       "via": "rss",
       "rssError": null,
@@ -399,6 +408,33 @@
       "matchedCount": 0
     },
     {
+      "gameId": "zenless-zone-zero",
+      "channel": "UClrzmGoGli07wKzWdfaN-lA",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 1
+    },
+    {
+      "gameId": "zenless-zone-zero",
+      "channel": "UCPrWbzHy_KtrXDMfdN6QYzQ",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 1
+    },
+    {
+      "gameId": "zenless-zone-zero",
+      "channel": "UCuy87CYImQp-rgOEYFF74cg",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
       "gameId": "neverness-to-everness",
       "channel": "@NTE_KO",
       "ok": true,
@@ -423,7 +459,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 6
+      "matchedCount": 5
     },
     {
       "gameId": "neverness-to-everness",
@@ -450,7 +486,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 1
+      "matchedCount": 0
     },
     {
       "gameId": "neverness-to-everness",
@@ -477,7 +513,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 0
+      "matchedCount": 2
     },
     {
       "gameId": "genshin-impact",
@@ -837,7 +873,16 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 2
+      "matchedCount": 4
+    },
+    {
+      "gameId": "arknights-endfield",
+      "channel": "UCfU17Z-yzGO41YB8KcfVLhg",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
     },
     {
       "gameId": "punishing-gray-raven",
@@ -846,7 +891,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 0
+      "matchedCount": 1
     },
     {
       "gameId": "punishing-gray-raven",
@@ -1047,6 +1092,24 @@
       "matchedCount": 0
     },
     {
+      "gameId": "vindictus",
+      "channel": "UCBsaAmsTc8iubk0LTd-g_CQ",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
+      "gameId": "vindictus",
+      "channel": "UCWQtjszt6rdG1cJK84-pZXw",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
       "gameId": "vindictus-defying-fate",
       "channel": "UC3aYuFGqSWLzZ7CvNlZ2aBw",
       "ok": true,
@@ -1107,7 +1170,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 1
+      "matchedCount": 3
     },
     {
       "gameId": "black-desert-pc",
@@ -1116,7 +1179,7 @@
       "via": "rss",
       "rssError": null,
       "feedCount": 15,
-      "matchedCount": 0
+      "matchedCount": 1
     },
     {
       "gameId": "black-desert-pc",
@@ -1157,6 +1220,24 @@
     {
       "gameId": "black-desert-pc",
       "channel": "UCMCiBEvVS06Jf5RtK-wiY1w",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
+      "gameId": "black-desert-pc",
+      "channel": "UCZMaCV1r13AFeH5ojK3m6VQ",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
+    },
+    {
+      "gameId": "black-desert-pc",
+      "channel": "UCI_ldQ0hOouubzM4TQab8Sw",
       "ok": true,
       "via": "rss",
       "rssError": null,
@@ -1459,6 +1540,15 @@
       "rssError": null,
       "feedCount": 15,
       "matchedCount": 1
+    },
+    {
+      "gameId": "monster-hunter-sunbreak",
+      "channel": "UCG8wOav28pu6mT9NXRlWohw",
+      "ok": true,
+      "via": "rss",
+      "rssError": null,
+      "feedCount": 15,
+      "matchedCount": 0
     },
     {
       "gameId": "monster-hunter-wilds",
@@ -6437,6 +6527,39 @@
       "characterReleaseBasis": "작품·확장판의 최초 정식 발매일"
     },
     {
+      "id": "1iJIDdYsiwk",
+      "title": "In-Depth Long Sword Guide | Monster Hunter World and Iceborne",
+      "gameId": "monster-hunter-iceborne",
+      "sourceKind": "creator",
+      "sourceChannel": "UC7Tyb4eUFnT3-kKjkwGaRCA",
+      "channelId": "UC7Tyb4eUFnT3-kKjkwGaRCA",
+      "channelTitle": "Pike Analysis",
+      "publishedAt": "2024-03-03T06:00:00-08:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1594S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "아이스본 태도의 기인 게이지, 간파베기, 특수납도 및 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=1iJIDdYsiwk",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "1iJIDdYsiwk",
+          "title": "In-Depth Long Sword Guide | Monster Hunter World and Iceborne",
+          "language": "en"
+        }
+      ],
+      "characterId": "monster-hunter-iceborne:long-sword",
+      "characterName": "태도",
+      "characterKind": "weapon",
+      "characterReleaseDate": "2019-09-06",
+      "characterReleaseOrder": 2,
+      "characterReleaseBasis": "작품·확장판의 최초 정식 발매일"
+    },
+    {
       "id": "M7VC6AHKrn4",
       "title": "The 10 LEVELS of Long Sword (太刀) Extended Ver. MHW: Iceborne - A Definitive Combo Guide",
       "gameId": "monster-hunter-iceborne",
@@ -10877,6 +11000,39 @@
       "characterReleaseBasis": "작품·확장판의 최초 정식 발매일"
     },
     {
+      "id": "XYEqCywkr-I",
+      "title": "5 Minute Long Sword Guide | ALL INPUTS! | Monster Hunter Rise | No Nonsense Weapon Guide Series",
+      "gameId": "monster-hunter-rise",
+      "sourceKind": "creator",
+      "sourceChannel": "UCBm8UC3QLuMVDAgQYViI_gA",
+      "channelId": "UCBm8UC3QLuMVDAgQYViI_gA",
+      "channelTitle": "KRRool",
+      "publishedAt": "2023-01-01T15:00:10-08:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT300S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "몬스터헌터 라이즈 태도의 기본 공격과 조작별 시연",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=XYEqCywkr-I",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "XYEqCywkr-I",
+          "title": "5 Minute Long Sword Guide | ALL INPUTS! | Monster Hunter Rise | No Nonsense Weapon Guide Series",
+          "language": "en"
+        }
+      ],
+      "characterId": "monster-hunter-rise:long-sword",
+      "characterName": "태도",
+      "characterKind": "weapon",
+      "characterReleaseDate": "2021-03-26",
+      "characterReleaseOrder": 2,
+      "characterReleaseBasis": "작품·확장판의 최초 정식 발매일"
+    },
+    {
       "id": "0Re7R7k554U",
       "title": "Monster Hunter Rise - Long Sword",
       "localizedTitles": [
@@ -10971,6 +11127,39 @@
         {
           "id": "ZWcwx39mpII",
           "title": "몬스터 헌터 라이즈 | 소드 & 실드 튜토리얼",
+          "language": "en"
+        }
+      ],
+      "characterId": "monster-hunter-rise:sword-shield",
+      "characterName": "한손검",
+      "characterKind": "weapon",
+      "characterReleaseDate": "2021-03-26",
+      "characterReleaseOrder": 3,
+      "characterReleaseBasis": "작품·확장판의 최초 정식 발매일"
+    },
+    {
+      "id": "RnEBgOeP_0k",
+      "title": "5 Minute Sword and Shield Guide | Monster Hunter Rise | No Nonsense Weapon Guide Series",
+      "gameId": "monster-hunter-rise",
+      "sourceKind": "creator",
+      "sourceChannel": "UCBm8UC3QLuMVDAgQYViI_gA",
+      "channelId": "UCBm8UC3QLuMVDAgQYViI_gA",
+      "channelTitle": "KRRool",
+      "publishedAt": "2021-10-09T19:47:45-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT300S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "몬스터헌터 라이즈 한손검의 기본 조작과 동작 시연",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=RnEBgOeP_0k",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "RnEBgOeP_0k",
+          "title": "5 Minute Sword and Shield Guide | Monster Hunter Rise | No Nonsense Weapon Guide Series",
           "language": "en"
         }
       ],
@@ -14553,6 +14742,39 @@
       "characterKind": "weapon",
       "characterReleaseDate": "2022-06-30",
       "characterReleaseOrder": 8,
+      "characterReleaseBasis": "작품·확장판의 최초 정식 발매일"
+    },
+    {
+      "id": "EJYJkgoJmHw",
+      "title": "MHR Sunbreak: The BEST GreatSword Combos (Guide)",
+      "gameId": "monster-hunter-sunbreak",
+      "sourceKind": "creator",
+      "sourceChannel": "UCG8wOav28pu6mT9NXRlWohw",
+      "channelId": "UCG8wOav28pu6mT9NXRlWohw",
+      "channelTitle": "Team Darkside",
+      "publishedAt": "2022-07-03T03:37:31-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT332S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "몬스터헌터 선브레이크 대검 콤보 운용",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=EJYJkgoJmHw",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "EJYJkgoJmHw",
+          "title": "MHR Sunbreak: The BEST GreatSword Combos (Guide)",
+          "language": "en"
+        }
+      ],
+      "characterId": "monster-hunter-sunbreak:great-sword",
+      "characterName": "대검",
+      "characterKind": "weapon",
+      "characterReleaseDate": "2022-06-30",
+      "characterReleaseOrder": 1,
       "characterReleaseBasis": "작품·확장판의 최초 정식 발매일"
     },
     {
@@ -26223,6 +26445,40 @@
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
     },
     {
+      "id": "tREclpJOhso",
+      "title": "Shorekeeper (Gardienne du littoral) | Wuthering Waves – Skill Showcase Slow Motion | 4K",
+      "gameId": "wuthering-waves",
+      "sourceKind": "creator",
+      "sourceChannel": "UCxwrCovkfxtn-76Aad0DIdw",
+      "channelId": "UCxwrCovkfxtn-76Aad0DIdw",
+      "channelTitle": "YukyTsuki - Gaming Cutscene",
+      "publishedAt": "2026-12-08T18:44:06+00:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT217S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "파수인의 공격과 기술 이펙트를 슬로모션으로 시연",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=tREclpJOhso",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "tREclpJOhso",
+          "title": "Shorekeeper (Gardienne du littoral) | Wuthering Waves – Skill Showcase Slow Motion | 4K",
+          "language": ""
+        }
+      ],
+      "characterId": "wuthering-waves:shorekeeper",
+      "characterName": "파수인",
+      "characterKind": "character",
+      "characterReleaseDate": "2024-09-29",
+      "characterReleaseOrder": 23,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "fiet2zYxvCQ",
       "title": "Shorekeeper Special Intro Skill showcase rotation..",
       "gameId": "wuthering-waves",
@@ -26886,6 +27142,39 @@
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
     },
     {
+      "id": "jZsRCzXaTTY",
+      "title": "How to Play Harumasa [2.6 Rework] (Main Mechanics, Builds, & Teams Full Guide) | ZZZ Made EZ",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelId": "UCvpx2wJnOhCExPLs4a1mfoQ",
+      "channelTitle": "The Sacred Spear",
+      "publishedAt": "2026-05-16T20:19:31-07:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1732S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "하루마사의 2.6 개편 기본 공격, 신규 기술과 궁극기",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=jZsRCzXaTTY",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "jZsRCzXaTTY",
+          "title": "How to Play Harumasa [2.6 Rework] (Main Mechanics, Builds, & Teams Full Guide) | ZZZ Made EZ",
+          "language": "en"
+        }
+      ],
+      "characterId": "zenless-zone-zero:asaba-harumasa",
+      "characterName": "아사바 하루마사",
+      "characterKind": "character",
+      "characterReleaseDate": "2024-12-18",
+      "characterReleaseOrder": 25,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "XgFGrP6AdYk",
       "title": "ZZZ Harumasa New Buffed Skill Animation",
       "gameId": "zenless-zone-zero",
@@ -27360,6 +27649,39 @@
         {
           "id": "7xV26XkCqRw",
           "title": "Astra Yao | Showcase Gameplay - ZZZ",
+          "language": "en"
+        }
+      ],
+      "characterId": "zenless-zone-zero:astra-yao",
+      "characterName": "아스트라 야오",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-01-22",
+      "characterReleaseOrder": 27,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
+      "id": "YWqJsuABres",
+      "title": "Simple Astra Yao Guide In 5 Minutes - Zenless Zone Zero 1.5",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UCuy87CYImQp-rgOEYFF74cg",
+      "channelId": "UCuy87CYImQp-rgOEYFF74cg",
+      "channelTitle": "Clearing Skies Vtuber",
+      "publishedAt": "2025-01-22T02:41:20-08:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT300S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "아스트라 야오의 기술과 전투 연계 해설",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=YWqJsuABres",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "YWqJsuABres",
+          "title": "Simple Astra Yao Guide In 5 Minutes - Zenless Zone Zero 1.5",
           "language": "en"
         }
       ],
@@ -32195,6 +32517,39 @@
       "verificationSource": "https://www.youtube.com/channel/UCFNvImQPCQUsEUWZmpV-AiQ/videos"
     },
     {
+      "id": "iiQ7piumNwc",
+      "title": "COMPLETE Buling Guide & Build - Kit, Best Echoes, Weapons, Teams & Showcase | Wuthering Waves",
+      "gameId": "wuthering-waves",
+      "sourceKind": "creator",
+      "sourceChannel": "UCuDGCvVSfkE2_bfkFQK0ZrQ",
+      "channelId": "UCuDGCvVSfkE2_bfkFQK0ZrQ",
+      "channelTitle": "frenchtutor_",
+      "publishedAt": "2025-12-10T18:01:01-08:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT800S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "복령의 기본 기술, 회로 게이지 및 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=iiQ7piumNwc",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "iiQ7piumNwc",
+          "title": "COMPLETE Buling Guide & Build - Kit, Best Echoes, Weapons, Teams & Showcase | Wuthering Waves",
+          "language": "en"
+        }
+      ],
+      "characterId": "wuthering-waves:buling",
+      "characterName": "복령",
+      "characterKind": "character",
+      "characterReleaseDate": "2025-12-11",
+      "characterReleaseOrder": 43,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "0UVZRIHDCPw",
       "title": "반악 캐릭터 플레이「무도 심사」 | 젠레스 존 제로",
       "publishedAt": "2025-12-15T19:59:59-08:00",
@@ -32836,6 +33191,40 @@
       "referenceScope": "official-preview"
     },
     {
+      "id": "1xZcHWojP-4",
+      "title": "Lifeng - Character Showcase | Arknights: Endfield",
+      "gameId": "arknights-endfield",
+      "sourceKind": "creator",
+      "sourceChannel": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelId": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelTitle": "GachaStage",
+      "publishedAt": "2026-11-25T15:45:38+00:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT208S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "여풍의 기술·궁극기와 실제 교전",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=1xZcHWojP-4",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "1xZcHWojP-4",
+          "title": "Lifeng - Character Showcase | Arknights: Endfield",
+          "language": "en"
+        }
+      ],
+      "characterId": "arknights-endfield:lifeng",
+      "characterName": "여풍",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-01-22",
+      "characterReleaseOrder": 14,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "GEi4zpXqz40",
       "title": "「명일방주: 엔드필드」 오퍼레이터 전투 시연 - 울프가드",
       "publishedAt": "2026-01-14T19:00:32-08:00",
@@ -32863,6 +33252,39 @@
       "characterReleaseOrder": 15,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정",
       "referenceScope": "official-preview"
+    },
+    {
+      "id": "V6vgVj03G8s",
+      "title": "Wulfgard - Character Showcase | Arknights: Endfield",
+      "gameId": "arknights-endfield",
+      "sourceKind": "creator",
+      "sourceChannel": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelId": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelTitle": "GachaStage",
+      "publishedAt": "2026-10-14T07:45:16-07:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT195S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "울프가드의 기술·궁극기와 실제 교전",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=V6vgVj03G8s",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "V6vgVj03G8s",
+          "title": "Wulfgard - Character Showcase | Arknights: Endfield",
+          "language": "en"
+        }
+      ],
+      "characterId": "arknights-endfield:wulfgard",
+      "characterName": "울프가드",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-01-22",
+      "characterReleaseOrder": 15,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
     },
     {
       "id": "57mOFM6f5kQ",
@@ -32925,6 +33347,40 @@
       "characterKind": "character",
       "characterReleaseDate": "2026-01-22",
       "characterReleaseOrder": 16,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
+      "id": "1sFfsoeeDpk",
+      "title": "Xaihi - Character Showcase | Arknights: Endfield",
+      "gameId": "arknights-endfield",
+      "sourceKind": "creator",
+      "sourceChannel": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelId": "UCOjwZTC0s1XzsP0hUgbNPDg",
+      "channelTitle": "GachaStage",
+      "publishedAt": "2026-11-15T14:45:12+00:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT202S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "자이히의 기술·궁극기와 실제 교전",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=1sFfsoeeDpk",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "1sFfsoeeDpk",
+          "title": "Xaihi - Character Showcase | Arknights: Endfield",
+          "language": "en"
+        }
+      ],
+      "characterId": "arknights-endfield:xaihi",
+      "characterName": "자이히",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-01-22",
+      "characterReleaseOrder": 17,
       "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
     },
     {
@@ -37750,6 +38206,39 @@
       "referenceScope": "official-preview"
     },
     {
+      "id": "jVy2LhFhnEY",
+      "title": "Typhoeus All Animations & Combat Showcase | Arknights Endfield",
+      "gameId": "arknights-endfield",
+      "sourceKind": "creator",
+      "sourceChannel": "UCfU17Z-yzGO41YB8KcfVLhg",
+      "channelId": "UCfU17Z-yzGO41YB8KcfVLhg",
+      "channelTitle": "VitreousGacha",
+      "publishedAt": "2026-09-01T23:53:29-07:00",
+      "language": "en",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT128S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "티프로스의 개별 전투 동작과 대기 모션",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=jVy2LhFhnEY",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "jVy2LhFhnEY",
+          "title": "Typhoeus All Animations & Combat Showcase | Arknights Endfield",
+          "language": "en"
+        }
+      ],
+      "characterId": "arknights-endfield:typhoeus",
+      "characterName": "티프로스",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-09-02",
+      "characterReleaseOrder": 31,
+      "characterReleaseBasis": "글로벌 / 아시아 출시 일정"
+    },
+    {
       "id": "0qNrlJxgoIg",
       "title": "이환 캐릭터 쇼케이스 丨링코",
       "publishedAt": "2026-09-03T20:00:11-07:00",
@@ -38994,6 +39483,40 @@
       "referenceScope": "official-preview"
     },
     {
+      "id": "ytMCWVD-_RY",
+      "title": "Robin Guide | Best Combo Team & Build | Zenless Zone Zero 3.4",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UCPrWbzHy_KtrXDMfdN6QYzQ",
+      "channelId": "UCPrWbzHy_KtrXDMfdN6QYzQ",
+      "channelTitle": "MrEzioArt",
+      "publishedAt": "2026-12-05T17:33:54+00:00",
+      "language": "en",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT167S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "로빈의 전투 기술·공격 연계 및 운용",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=ytMCWVD-_RY",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "ytMCWVD-_RY",
+          "title": "Robin Guide | Best Combo Team & Build | Zenless Zone Zero 3.4",
+          "language": "en"
+        }
+      ],
+      "characterId": "zenless-zone-zero:robin",
+      "characterName": "로빈",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-12-02",
+      "characterReleaseOrder": null,
+      "characterReleaseBasis": "3.4 버전 정식 출시일"
+    },
+    {
       "id": "ZNf4RekyVJ8",
       "title": "태양을 가져온 자 캐릭터 플레이 「태양이 지기 전에」 | 젠레스 존 제로",
       "publishedAt": "2026-11-25T04:00:00+00:00",
@@ -39030,6 +39553,40 @@
       "verificationSource": "https://www.youtube.com/channel/UCmry1hfaRHI_iTfxUMhC8mA/videos"
     },
     {
+      "id": "eYsKl_9hSXI",
+      "title": "【ゼンゼロ】危局強襲戦 逆境 異性体・クサリク 無凸サンブリンガー 33150pts｜S51 Deadly Assault Adversity kusarikku M0 Sunbringer 33k",
+      "gameId": "zenless-zone-zero",
+      "sourceKind": "creator",
+      "sourceChannel": "UClrzmGoGli07wKzWdfaN-lA",
+      "channelId": "UClrzmGoGli07wKzWdfaN-lA",
+      "channelTitle": "Antenna",
+      "publishedAt": "2026-12-03T09:00:29+00:00",
+      "language": "ja",
+      "type": "개별 모션",
+      "gameVerified": true,
+      "duration": "PT276S",
+      "referenceScope": "motion-excerpt",
+      "referenceCoverageNote": "정식 3.4 위험한 강습전의 태양을 가져온 자 실전 공격 시연",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=eYsKl_9hSXI",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "eYsKl_9hSXI",
+          "title": "【ゼンゼロ】危局強襲戦 逆境 異性体・クサリク 無凸サンブリンガー 33150pts｜S51 Deadly Assault Adversity kusarikku M0 Sunbringer 33k",
+          "language": "ja"
+        }
+      ],
+      "characterId": "zenless-zone-zero:sunbringer",
+      "characterName": "태양을 가져온 자",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-12-02",
+      "characterReleaseOrder": null,
+      "characterReleaseBasis": "3.4 버전 정식 출시일"
+    },
+    {
       "id": "ex-JoebggiE",
       "title": "이환 캐릭터 쇼케이스 丨Exe",
       "publishedAt": "2026-11-26T02:00:10+00:00",
@@ -39064,6 +39621,75 @@
       },
       "verification": "public-channel-videos",
       "verificationSource": "https://www.youtube.com/channel/UC0042GfGERAl0AzXR0j8TPA/videos"
+    },
+    {
+      "id": "GMFFA1Vjzdo",
+      "title": "「카오스」전투 스킬 전시 #퍼니싱",
+      "publishedAt": "2026-12-07T04:00:13+00:00",
+      "channelTitle": "퍼니싱:그레이 레이븐",
+      "channelId": "UCD3ClCZBZ8VLg_PfYMGOJjA",
+      "gameId": "punishing-gray-raven",
+      "language": "ko",
+      "type": "출시 전 공식 시연",
+      "sourceChannel": "UCD3ClCZBZ8VLg_PfYMGOJjA",
+      "sourceKind": "official",
+      "gameVerified": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "GMFFA1Vjzdo",
+          "title": "「카오스」전투 스킬 전시 #퍼니싱",
+          "language": ""
+        }
+      ],
+      "characterId": "punishing-gray-raven:chaos",
+      "characterName": "카오스",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-12-17",
+      "characterReleaseOrder": null,
+      "characterReleaseBasis": "7주년 버전 출시 예정",
+      "duration": "PT62S",
+      "referenceScope": "official-preview",
+      "reviewedAt": "2026-12-11",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=GMFFA1Vjzdo"
+    },
+    {
+      "id": "t9OeVIBZtuI",
+      "title": "이환 캐릭터 쇼케이스丨니샤",
+      "publishedAt": "2026-12-08T03:00:09+00:00",
+      "channelTitle": "이환",
+      "channelId": "UC0042GfGERAl0AzXR0j8TPA",
+      "gameId": "neverness-to-everness",
+      "language": "ko",
+      "type": "출시 전 공식 시연",
+      "sourceChannel": "@NTE_KO",
+      "sourceKind": "official",
+      "gameVerified": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "t9OeVIBZtuI",
+          "title": "이환 캐릭터 쇼케이스丨니샤",
+          "language": "ko"
+        },
+        {
+          "id": "6_XhFv9cFTo",
+          "title": "NTE Combat Showcase | Nitsa",
+          "language": "en"
+        }
+      ],
+      "characterId": "neverness-to-everness:nitsa",
+      "characterName": "니샤",
+      "characterKind": "character",
+      "characterReleaseDate": "2026-12-23",
+      "characterReleaseOrder": null,
+      "characterReleaseBasis": "1.6 버전 전반 출시 예정",
+      "duration": "PT90S",
+      "referenceScope": "official-preview",
+      "reviewedAt": "2026-12-11",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=t9OeVIBZtuI"
     },
     {
       "id": "dxJ3dfWjby8",
@@ -41674,6 +42300,73 @@
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
+      "id": "NA77c3sXTJg",
+      "title": "검은사막(BDO) 낭만고래와 춤추는 해적 전승 커세어 사냥(PVE) 가이드.",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCYynGWFMmfYIASLXA6Pys0w",
+      "channelId": "UCYynGWFMmfYIASLXA6Pys0w",
+      "channelTitle": "KIMO키모",
+      "publishedAt": "2026-10-27T11:00:08+00:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT879S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 전승 커세어의 이동 기술과 PvE 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=NA77c3sXTJg",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "NA77c3sXTJg",
+          "title": "검은사막(BDO) 낭만고래와 춤추는 해적 전승 커세어 사냥(PVE) 가이드.",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:10",
+      "characterName": "커세어",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 23,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "hRWW_-UOJfI",
+      "title": "전승 커세어 신규 PVP 콤보 및 다수전 운영 가이드 - 검은사막",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCZMaCV1r13AFeH5ojK3m6VQ",
+      "channelId": "UCZMaCV1r13AFeH5ojK3m6VQ",
+      "channelTitle": "애기앙마",
+      "publishedAt": "2024-07-26T03:37:44-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT625S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 전승 커세어의 PvP 기술 연계와 슬로모션",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=hRWW_-UOJfI",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "hRWW_-UOJfI",
+          "title": "전승 커세어 신규 PVP 콤보 및 다수전 운영 가이드 - 검은사막",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:10",
+      "characterName": "커세어",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 23,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
       "id": "j60g34Mvmg4",
       "title": "드라카니아 각성, 파멸의 비행이 시작된다ㅣ검은사막",
       "localizedTitles": [
@@ -41695,6 +42388,39 @@
         {
           "id": "j60g34Mvmg4",
           "title": "드라카니아 각성, 파멸의 비행이 시작된다ㅣ검은사막",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:7",
+      "characterName": "드라카니아",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 24,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "tIsseWK5Ykg",
+      "title": "드라카니아 통합 가이드 - 전승&각성 간단 무한 콤보 l 검은사막",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCI_ldQ0hOouubzM4TQab8Sw",
+      "channelId": "UCI_ldQ0hOouubzM4TQab8Sw",
+      "channelTitle": "쿠이루",
+      "publishedAt": "2023-08-25T05:00:09-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT435S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 전승·각성 드라카니아의 주요 기술과 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=tIsseWK5Ykg",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "tIsseWK5Ykg",
+          "title": "드라카니아 통합 가이드 - 전승&각성 간단 무한 콤보 l 검은사막",
           "language": "ko"
         }
       ],
@@ -41770,6 +42496,73 @@
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
+      "id": "70FDdxEbo2o",
+      "title": "【검은사막】각성 우사 | PVE 가이드 | Awakening Woosa | PVE Guide",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelId": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelTitle": "얌비얌 YamBiYam",
+      "publishedAt": "2025-09-07T11:48:45-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT854S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 각성 우사의 공격·이동 기술과 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=70FDdxEbo2o",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "70FDdxEbo2o",
+          "title": "【검은사막】각성 우사 | PVE 가이드 | Awakening Woosa | PVE Guide",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:30",
+      "characterName": "우사",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 25,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "-ZX-8ZNql7Y",
+      "title": "【검은사막】완벽한 육각형 전승 우사 | PVE 가이드 콤보 & 특화 | Succession Woosa | PVE Guide Combo & Addons",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelId": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelTitle": "얌비얌 YamBiYam",
+      "publishedAt": "2026-09-13T14:45:44+00:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1724S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 전승 우사의 공격·이동 기술과 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=-ZX-8ZNql7Y",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "-ZX-8ZNql7Y",
+          "title": "【검은사막】완벽한 육각형 전승 우사 | PVE 가이드 콤보 & 특화 | Succession Woosa | PVE Guide Combo & Addons",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:30",
+      "characterName": "우사",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 25,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
       "id": "DB2XCQMmpx8",
       "title": "신규 클래스, 우사 전투영상｜검은사막",
       "localizedTitles": [
@@ -41802,6 +42595,42 @@
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
+      "id": "3HXN84Si514",
+      "title": "검은사막(BDO) 여우 분신 전승매구 사냥(PVE) 가이드.",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCYynGWFMmfYIASLXA6Pys0w",
+      "channelId": "UCYynGWFMmfYIASLXA6Pys0w",
+      "channelTitle": "KIMO키모",
+      "publishedAt": "2026-08-25T04:00:17-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT829S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 전승 매구의 분신·이동 기술과 콤보",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=3HXN84Si514",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "localizedTitles": [
+        "매구"
+      ],
+      "variants": [
+        {
+          "id": "3HXN84Si514",
+          "title": "검은사막(BDO) 여우 분신 전승매구 사냥(PVE) 가이드.",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:15",
+      "characterName": "매구",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 26,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
       "id": "DEZG_t4quwg",
       "title": "여우 신령의 힘을 온전히 받아들인, 매구 전투 영상",
       "localizedTitles": [
@@ -41831,6 +42660,42 @@
       "characterKind": "character",
       "characterReleaseDate": null,
       "characterReleaseOrder": 26,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "wgXtKf3xpto",
+      "title": "[검은사막] - 신규 캐릭터 스칼라에 대하여 (스킬콤보, 특화, 설명 참조!)",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCFQ-3VuzA_R8VnhYKderq0Q",
+      "channelId": "UCFQ-3VuzA_R8VnhYKderq0Q",
+      "channelTitle": "에그밥TV",
+      "publishedAt": "2023-12-24T18:06:52-08:00",
+      "language": "ko",
+      "type": "개별 기술 모션",
+      "gameVerified": true,
+      "duration": "PT409S",
+      "referenceScope": "skill-excerpt",
+      "referenceCoverageNote": "검은사막 PC 스칼라의 중력 기술과 공격 연계",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=wgXtKf3xpto",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "localizedTitles": [
+        "스칼라"
+      ],
+      "variants": [
+        {
+          "id": "wgXtKf3xpto",
+          "title": "[검은사막] - 신규 캐릭터 스칼라에 대하여 (스킬콤보, 특화, 설명 참조!)",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:6",
+      "characterName": "스칼라",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 27,
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
@@ -41930,6 +42795,39 @@
       "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
     },
     {
+      "id": "-yzmtj4hAAk",
+      "title": "이제는 1티어다! 전승 도사 가이드 영상! [새롭게 바뀐 콤보, 특화설정 등]",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UC_dz1SBI2RTWGs4muFT4LpA",
+      "channelId": "UC_dz1SBI2RTWGs4muFT4LpA",
+      "channelTitle": "토친",
+      "publishedAt": "2024-08-22T06:53:24-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT576S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 전승 도사의 스킬 콤보와 실전 적용",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=-yzmtj4hAAk",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "-yzmtj4hAAk",
+          "title": "이제는 1티어다! 전승 도사 가이드 영상! [새롭게 바뀐 콤보, 특화설정 등]",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:33",
+      "characterName": "도사",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 28,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
       "id": "FK1mEvRu6cU",
       "title": "[검은사막] 데드아이 기술 · 콤보 영상 (4K) | 검은사막 | Black Desert",
       "localizedTitles": [
@@ -41951,6 +42849,40 @@
         {
           "id": "FK1mEvRu6cU",
           "title": "[검은사막] 데드아이 기술 · 콤보 영상 (4K) | 검은사막 | Black Desert",
+          "language": "ko"
+        }
+      ],
+      "characterId": "black-desert-pc:34",
+      "characterName": "데드아이",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 29,
+      "characterReleaseBasis": "공식 클래스 목록 순서 · 일자 미확인"
+    },
+    {
+      "id": "4udDDXQRIKM",
+      "title": "【검은사막】마가이아의 신 데드아이 | 마가이아 콤보 특화 가이드 | God of Magaia Deadeye | Combo Guide",
+      "gameId": "black-desert-pc",
+      "sourceKind": "creator",
+      "sourceChannel": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelId": "UCbxPP6522NWKzXX9E-Tg-Vw",
+      "channelTitle": "얌비얌 YamBiYam",
+      "publishedAt": "2026-08-29T03:08:11+00:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT3905S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "검은사막 PC 데드아이의 기본·보스 콤보와 실전 시연",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=4udDDXQRIKM",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "requiresReleaseWindow": false,
+      "variants": [
+        {
+          "id": "4udDDXQRIKM",
+          "title": "【검은사막】마가이아의 신 데드아이 | 마가이아 콤보 특화 가이드 | God of Magaia Deadeye | Combo Guide",
           "language": "ko"
         }
       ],
@@ -43113,6 +44045,39 @@
       "characterReleaseBasis": "공식 신규 캐릭터 추가 순서 · 일자 미확인"
     },
     {
+      "id": "bvLIkwkOdiw",
+      "title": "[마영전] 델리아 공략 및 사용법 (고정댓 확인)",
+      "gameId": "vindictus",
+      "sourceKind": "creator",
+      "sourceChannel": "UCBsaAmsTc8iubk0LTd-g_CQ",
+      "channelId": "UCBsaAmsTc8iubk0LTd-g_CQ",
+      "channelTitle": "루코탄",
+      "publishedAt": "2023-10-16T10:57:30-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT471S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "델리아의 이슈스·라슈스 등 스킬과 공격 연결",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=bvLIkwkOdiw",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "bvLIkwkOdiw",
+          "title": "[마영전] 델리아 공략 및 사용법 (고정댓 확인)",
+          "language": "ko"
+        }
+      ],
+      "characterId": "vindictus:delia",
+      "characterName": "델리아",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 11,
+      "characterReleaseBasis": "공식 신규 캐릭터 추가 순서 · 일자 미확인"
+    },
+    {
       "id": "uhc21-7KuJs",
       "title": "[마비노기 영웅전] 신규 캐릭터 '미리' 시네마틱",
       "localizedTitles": [
@@ -43166,6 +44131,39 @@
         {
           "id": "G-ndisVKS28",
           "title": "[마비노기 영웅전] 신규 캐릭터 '그림덴' 플레이 영상",
+          "language": "ko"
+        }
+      ],
+      "characterId": "vindictus:grimden",
+      "characterName": "그림덴",
+      "characterKind": "character",
+      "characterReleaseDate": null,
+      "characterReleaseOrder": 13,
+      "characterReleaseBasis": "공식 신규 캐릭터 추가 순서 · 일자 미확인"
+    },
+    {
+      "id": "8PXnCxzlblU",
+      "title": "마비노기 영웅전 캐릭터 공략 4편 2026 그림덴 ver. / Vindictus 2026 Grimden Guide",
+      "gameId": "vindictus",
+      "sourceKind": "creator",
+      "sourceChannel": "UCWQtjszt6rdG1cJK84-pZXw",
+      "channelId": "UCWQtjszt6rdG1cJK84-pZXw",
+      "channelTitle": "영웅",
+      "publishedAt": "2026-08-27T06:07:22-07:00",
+      "language": "ko",
+      "type": "해설 가이드",
+      "gameVerified": true,
+      "duration": "PT1381S",
+      "referenceScope": "commentary-guide",
+      "referenceCoverageNote": "그림덴의 전투 운용과 기술 시연",
+      "verification": "public-watch-page",
+      "verificationSource": "https://www.youtube.com/watch?v=8PXnCxzlblU",
+      "reviewedAt": "2026-12-11",
+      "reviewedAfterCharacterRelease": true,
+      "variants": [
+        {
+          "id": "8PXnCxzlblU",
+          "title": "마비노기 영웅전 캐릭터 공략 4편 2026 그림덴 ver. / Vindictus 2026 Grimden Guide",
           "language": "ko"
         }
       ],
