@@ -2910,7 +2910,12 @@
       "releaseDate": "2026-04-30",
       "releaseBasis": "글로벌 / 아시아 출시 일정",
       "source": "https://gachatracker.app/games/wuwa/characters/",
-      "releaseOrder": 49
+      "releaseOrder": 49,
+      "weaponTags": [
+        "sword"
+      ],
+      "weaponTagBasis": "Sword",
+      "weaponTagSource": "https://www.dearplayers.com/en-US/updates/wuthering-waves/2037363998123782478"
     },
     {
       "id": "wuthering-waves:lingyang",
@@ -3932,7 +3937,12 @@
       "releaseDate": "2024-12-18",
       "releaseBasis": "글로벌 / 아시아 출시 일정",
       "source": "https://metammo.com/guides/zenless-zone-zero-all-characters-list",
-      "releaseOrder": 26
+      "releaseOrder": 26,
+      "weaponTags": [
+        "katana"
+      ],
+      "weaponTagBasis": "Katana",
+      "weaponTagSource": "https://www.artshouldhurt.com/zenless-zone-zero"
     },
     {
       "id": "zenless-zone-zero:astra-yao",
@@ -4006,7 +4016,12 @@
       "releaseDate": "2025-04-02",
       "releaseBasis": "글로벌 / 아시아 출시 일정",
       "source": "https://metammo.com/guides/zenless-zone-zero-all-characters-list",
-      "releaseOrder": 31
+      "releaseOrder": 31,
+      "weaponTags": [
+        "firearm"
+      ],
+      "weaponTagBasis": "Sniper rifle",
+      "weaponTagSource": "https://www.techradar.com/gaming/zenless-zone-zero-version-1-6-will-finally-let-you-play-as-a-furry-gunslinger"
     },
     {
       "id": "zenless-zone-zero:vivian-banshee",
@@ -4034,7 +4049,12 @@
       "releaseDate": "2025-05-14",
       "releaseBasis": "글로벌 / 아시아 출시 일정",
       "source": "https://metammo.com/guides/zenless-zone-zero-all-characters-list",
-      "releaseOrder": 33
+      "releaseOrder": 33,
+      "weaponTags": [
+        "scythe"
+      ],
+      "weaponTagBasis": "Scythe",
+      "weaponTagSource": "https://www.icy-veins.com/zenless-zone-zero/hugo-vlad-profile-skills-mindscapes"
     },
     {
       "id": "zenless-zone-zero:pan-yinhu",
@@ -4231,7 +4251,12 @@
       "releaseDate": "2025-12-17",
       "releaseBasis": "글로벌 / 아시아 출시 일정",
       "source": "https://metammo.com/guides/zenless-zone-zero-all-characters-list",
-      "releaseOrder": 45
+      "releaseOrder": 45,
+      "weaponTags": [
+        "fist"
+      ],
+      "weaponTagBasis": "Fists",
+      "weaponTagSource": "https://wiki.hoyolab.com/pc/zzz/entry/934?lang=en-us"
     },
     {
       "id": "zenless-zone-zero:ye-shunguang",
@@ -7149,7 +7174,12 @@
       "releaseDate": "2023-12-14",
       "releaseBasis": "라이징 출시 / 공식 DLC 발매일",
       "source": "https://rising.granbluefantasy.jp/en/",
-      "releaseOrder": 9
+      "releaseOrder": 9,
+      "weaponTags": [
+        "whip"
+      ],
+      "weaponTagBasis": "Whip",
+      "weaponTagSource": "https://rising.granbluefantasy.jp/en/characters/detail?char=ferry"
     },
     {
       "id": "granblue-versus-rising:zeta",
@@ -7180,7 +7210,12 @@
       "releaseDate": "2023-12-14",
       "releaseBasis": "라이징 출시 / 공식 DLC 발매일",
       "source": "https://rising.granbluefantasy.jp/en/",
-      "releaseOrder": 23
+      "releaseOrder": 23,
+      "weaponTags": [
+        "scythe"
+      ],
+      "weaponTagBasis": "Scythe",
+      "weaponTagSource": "https://rising.granbluefantasy.jp/en/characters/detail?char=vaseraga"
     },
     {
       "id": "granblue-versus-rising:narmaya",
@@ -7211,7 +7246,12 @@
       "releaseDate": "2023-12-14",
       "releaseBasis": "라이징 출시 / 공식 DLC 발매일",
       "source": "https://rising.granbluefantasy.jp/en/",
-      "releaseOrder": 22
+      "releaseOrder": 22,
+      "weaponTags": [
+        "fist"
+      ],
+      "weaponTagBasis": "Fists",
+      "weaponTagSource": "https://rising.granbluefantasy.jp/en/characters/detail?char=soriz"
     },
     {
       "id": "granblue-versus-rising:zooey",
@@ -7263,7 +7303,12 @@
       "releaseDate": "2023-12-14",
       "releaseBasis": "라이징 출시 / 공식 DLC 발매일",
       "source": "https://rising.granbluefantasy.jp/en/",
-      "releaseOrder": 1
+      "releaseOrder": 1,
+      "weaponTags": [
+        "spear"
+      ],
+      "weaponTagBasis": "Spear",
+      "weaponTagSource": "https://rising.granbluefantasy.jp/en/characters/detail?char=anre"
     },
     {
       "id": "granblue-versus-rising:eustace",
@@ -7276,7 +7321,12 @@
       "releaseDate": "2023-12-14",
       "releaseBasis": "라이징 출시 / 공식 DLC 발매일",
       "source": "https://rising.granbluefantasy.jp/en/",
-      "releaseOrder": 8
+      "releaseOrder": 8,
+      "weaponTags": [
+        "firearm"
+      ],
+      "weaponTagBasis": "Flamek Thunder",
+      "weaponTagSource": "https://rising.granbluefantasy.jp/en/characters/detail?char=eustace"
     },
     {
       "id": "granblue-versus-rising:seox",
@@ -12154,7 +12204,8 @@
       "name": "엘림",
       "aliases": [
         "Elim",
-        "엘림"
+        "엘림",
+        "Elyms"
       ],
       "releaseDate": "2026-11-11",
       "releaseOrder": 25,
@@ -13770,7 +13821,12 @@
       "releaseDate": "2026-08-03",
       "releaseOrder": 31,
       "releaseBasis": "DLC 캐릭터 추가일",
-      "source": "https://steamcommunity.com/app/1364780/announcements/?l=english"
+      "source": "https://steamcommunity.com/app/1364780/announcements/?l=english",
+      "weaponTags": [
+        "dagger"
+      ],
+      "weaponTagBasis": "Karambit",
+      "weaponTagSource": "https://prtimes.jp/main/html/rd/p/000005931.000013450.html"
     },
     {
       "id": "street-fighter-6:arjun",
@@ -13872,8 +13928,25 @@
         "Chaos"
       ],
       "releaseDate": "2026-12-17",
-      "releaseBasis": "7주년 버전 출시 예정",
-      "source": "https://x.com/grayraven_kr/status/2130135279151239578"
+      "releaseBasis": "한국 7주년 업데이트 정식 출시",
+      "source": "https://x.com/grayraven_kr/status/2133396773079052601"
+    },
+    {
+      "id": "wuthering-waves:anna",
+      "gameId": "wuthering-waves",
+      "name": "안나",
+      "aliases": [
+        "안나",
+        "Anna"
+      ],
+      "releaseDate": "2026-12-22",
+      "releaseBasis": "4.0 버전 전반 출시 예정",
+      "source": "https://wutheringwaves.kurogames.com/en/main/news/detail/5930",
+      "weaponTags": [
+        "focus"
+      ],
+      "weaponTagSource": "https://wutheringwaves.kurogames.com/en/main/news/detail/5930",
+      "weaponTagBasis": "Rectifier"
     }
   ]
 }
