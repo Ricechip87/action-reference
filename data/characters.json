@@ -13,7 +13,12 @@
       "releaseDate": "2026-11-04",
       "releaseBasis": "글로벌 / 아시아 출시 일정",
       "source": "https://genshin.hoyoverse.com/en/news/detail/167139",
-      "releaseOrder": 125
+      "releaseOrder": 125,
+      "weaponTags": [
+        "sword"
+      ],
+      "weaponTagBasis": "Sword",
+      "weaponTagSource": "https://genshin.hoyoverse.com/en/news/detail/167187"
     },
     {
       "id": "genshin-impact:mitya",
@@ -26,7 +31,12 @@
       "releaseDate": "2026-11-04",
       "releaseBasis": "글로벌 / 아시아 출시 일정",
       "source": "https://genshin.hoyoverse.com/en/news/detail/167139",
-      "releaseOrder": 124
+      "releaseOrder": 124,
+      "weaponTags": [
+        "focus"
+      ],
+      "weaponTagBasis": "Catalyst",
+      "weaponTagSource": "https://genshin.hoyoverse.com/en/news/detail/167187"
     },
     {
       "id": "genshin-impact:vodyanitsa",
@@ -2616,7 +2626,12 @@
       "releaseDate": "2026-03-19",
       "releaseBasis": "글로벌 / 아시아 출시 일정",
       "source": "https://gachatracker.app/games/wuwa/characters/",
-      "releaseOrder": 48
+      "releaseOrder": 48,
+      "weaponTags": [
+        "fist"
+      ],
+      "weaponTagBasis": "Gauntlets",
+      "weaponTagSource": "https://wutheringwaves.wiki.gg/wiki/Gauntlets"
     },
     {
       "id": "wuthering-waves:augusta",
@@ -2795,7 +2810,12 @@
       "releaseDate": "2026-05-21",
       "releaseBasis": "글로벌 / 아시아 출시 일정",
       "source": "https://gachatracker.app/games/wuwa/characters/",
-      "releaseOrder": 50
+      "releaseOrder": 50,
+      "weaponTags": [
+        "focus"
+      ],
+      "weaponTagBasis": "Rectifier",
+      "weaponTagSource": "https://wikidock.com/wuwa/en/characters/1211"
     },
     {
       "id": "wuthering-waves:encore",
@@ -3155,7 +3175,12 @@
       "releaseDate": "2026-02-26",
       "releaseBasis": "글로벌 / 아시아 출시 일정",
       "source": "https://gachatracker.app/games/wuwa/characters/",
-      "releaseOrder": 47
+      "releaseOrder": 47,
+      "weaponTags": [
+        "fist"
+      ],
+      "weaponTagBasis": "Gauntlets",
+      "weaponTagSource": "https://wutheringwaves.wiki.gg/wiki/Gauntlets"
     },
     {
       "id": "wuthering-waves:lynae",
@@ -3507,7 +3532,12 @@
       "releaseDate": "2026-10-22",
       "releaseBasis": "글로벌 / 아시아 출시 일정",
       "source": "https://wudamage.com/countdown",
-      "releaseOrder": 59
+      "releaseOrder": 59,
+      "weaponTags": [
+        "sword"
+      ],
+      "weaponTagBasis": "Sword",
+      "weaponTagSource": "https://wuthering.gg/characters/suoming"
     },
     {
       "id": "zenless-zone-zero:alexandrina-sebastiane",
@@ -7029,7 +7059,8 @@
       "name": "레이아·기성",
       "aliases": [
         "rhea-giseong",
-        "레이아·기성"
+        "레이아·기성",
+        "Leia: Fortunaster"
       ],
       "releaseDate": "2026-11-05",
       "releaseBasis": "한국 공식 채널에서 확인한 출시 예정일",
@@ -7109,7 +7140,12 @@
       "releaseDate": "2023-12-14",
       "releaseBasis": "라이징 출시 / 공식 DLC 발매일",
       "source": "https://rising.granbluefantasy.jp/en/",
-      "releaseOrder": 14
+      "releaseOrder": 14,
+      "weaponTags": [
+        "dual-blades"
+      ],
+      "weaponTagBasis": "Dual blades",
+      "weaponTagSource": "https://rising.granbluefantasy.jp/en/characters/detail?char=lancelot"
     },
     {
       "id": "granblue-versus-rising:percival",
@@ -7135,7 +7171,12 @@
       "releaseDate": "2023-12-14",
       "releaseBasis": "라이징 출시 / 공식 DLC 발매일",
       "source": "https://rising.granbluefantasy.jp/en/",
-      "releaseOrder": 13
+      "releaseOrder": 13,
+      "weaponTags": [
+        "fist"
+      ],
+      "weaponTagBasis": "Wrestling",
+      "weaponTagSource": "https://rising.granbluefantasy.jp/en/characters/detail?char=ladiva"
     },
     {
       "id": "granblue-versus-rising:metera",
@@ -10260,7 +10301,8 @@
       "aliases": [
         "헤기",
         "Hagie",
-        "hagie"
+        "hagie",
+        "Sylas"
       ],
       "releaseDate": null,
       "releaseOrder": 10,
@@ -13916,8 +13958,8 @@
         "ニーシャ"
       ],
       "releaseDate": "2026-12-23",
-      "releaseBasis": "1.6 버전 전반 출시 예정",
-      "source": "https://www.youtube.com/watch?v=t9OeVIBZtuI"
+      "releaseBasis": "1.6 버전 전반 정식 출시",
+      "source": "https://nte.perfectworld.com/kr/article/news/gamenews/20261221/265738.html"
     },
     {
       "id": "punishing-gray-raven:chaos",
@@ -13940,13 +13982,68 @@
         "Anna"
       ],
       "releaseDate": "2026-12-22",
-      "releaseBasis": "4.0 버전 전반 출시 예정",
-      "source": "https://wutheringwaves.kurogames.com/en/main/news/detail/5930",
+      "releaseBasis": "4.0 버전 전반 정식 출시",
+      "source": "https://wutheringwaves.kurogames.com/en/main/news/detail/6027",
       "weaponTags": [
         "focus"
       ],
       "weaponTagSource": "https://wutheringwaves.kurogames.com/en/main/news/detail/5930",
       "weaponTagBasis": "Rectifier"
+    },
+    {
+      "id": "vindictus-defying-fate:noctia",
+      "gameId": "vindictus-defying-fate",
+      "name": "녹티아",
+      "aliases": [
+        "Noctia",
+        "녹티아"
+      ],
+      "releaseDate": null,
+      "releaseOrder": 5,
+      "releaseBasis": "2027년 출시 예정 · 공식 선공개",
+      "source": "https://kr-newsroom.nexon.com/press-center/3584422",
+      "weaponTags": [
+        "scythe"
+      ],
+      "weaponTagSource": "https://kr-newsroom.nexon.com/press-center/3584422",
+      "weaponTagBasis": "그림사이드"
+    },
+    {
+      "id": "lost-ark:tracer",
+      "gameId": "lost-ark",
+      "name": "트레이서",
+      "aliases": [
+        "트레이서",
+        "Tracer"
+      ],
+      "releaseOrder": 31,
+      "releaseDate": "2026-12-23",
+      "releaseBasis": "한국 서비스 클래스 추가일",
+      "source": "https://www.youtube.com/watch?v=VLI8WUq9Ylw",
+      "weaponTags": [
+        "bow"
+      ],
+      "weaponTagSource": "https://www.inven.co.kr/webzine/news/?iskin=lor&news=324788",
+      "weaponTagBasis": "롱보우·크로스보우"
+    },
+    {
+      "id": "genshin-impact:anastasya",
+      "gameId": "genshin-impact",
+      "name": "아나스타샤",
+      "aliases": [
+        "아나스타샤",
+        "Anastasya",
+        "アナスターシャ"
+      ],
+      "releaseDate": "2026-12-16",
+      "releaseOrder": 126,
+      "releaseBasis": "7.3 버전 전반 정식 출시",
+      "source": "https://genshin.hoyoverse.com/ko/news/detail/168359",
+      "weaponTags": [
+        "bow"
+      ],
+      "weaponTagBasis": "Bow",
+      "weaponTagSource": "https://www.hoyoverse.com/ko-kr/news/168375"
     }
   ]
 }
