@@ -1,7 +1,7 @@
-import {enrichVideos,compareRelease} from './character-catalog.mjs?v=nioh-weapons';
+import {enrichVideos,compareRelease} from './character-catalog.mjs?v=library-20261225';
 import {deduplicate} from './dedupe.mjs';
 import {GitHubSettings,collectionStatus} from './github-sync.mjs?v=weapon-tags-20261030';
-import {WEAPON_TYPES,normalizeWeaponTags,weaponTagsFor,matchesWeapon,updateWeaponTags} from './weapon-tags.mjs?v=nioh-weapons';
+import {WEAPON_TYPES,normalizeWeaponTags,weaponTagsFor,matchesWeapon,updateWeaponTags} from './weapon-tags.mjs?v=library-20261225';
 const $=s=>document.querySelector(s), key='frame-library-v1';
 let state={games:[],videos:[],videoWeaponTags:{},characterWeaponTags:{}}, remote=[], activeSource='official', github=null, syncBusy=false, monitor=0,catalog={characters:[]};
 let tagVideo=null;

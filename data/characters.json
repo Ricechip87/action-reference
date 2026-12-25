@@ -13250,228 +13250,6 @@
       "weaponTagSource": "https://coa.skykeep.net/classes/sugariff/"
     },
     {
-      "id": "nioh-2:sword",
-      "gameId": "nioh-2",
-      "name": "도",
-      "aliases": [
-        "Sword",
-        "Katana",
-        "일도",
-        "刀"
-      ],
-      "releaseDate": "2020-03-12",
-      "releaseOrder": 1,
-      "releaseBasis": "본편 출시일",
-      "source": "https://www.playstation.com/en-ca/editorial/8-new-things-you-will-be-doing-in-nioh-2/",
-      "kind": "weapon",
-      "weaponTags": [
-        "katana",
-        "sword"
-      ],
-      "weaponTagSource": "https://teamninja-studio.com/nioh2/en-us/"
-    },
-    {
-      "id": "nioh-2:dual-swords",
-      "gameId": "nioh-2",
-      "name": "이도",
-      "aliases": [
-        "Dual Swords",
-        "Dual Sword",
-        "쌍검",
-        "二刀"
-      ],
-      "releaseDate": "2020-03-12",
-      "releaseOrder": 2,
-      "releaseBasis": "본편 출시일",
-      "source": "https://www.playstation.com/en-ca/editorial/8-new-things-you-will-be-doing-in-nioh-2/",
-      "kind": "weapon",
-      "weaponTags": [
-        "dual-blades"
-      ],
-      "weaponTagSource": "https://teamninja-studio.com/nioh2/en-us/"
-    },
-    {
-      "id": "nioh-2:spear",
-      "gameId": "nioh-2",
-      "name": "창",
-      "aliases": [
-        "Spear",
-        "槍"
-      ],
-      "releaseDate": "2020-03-12",
-      "releaseOrder": 3,
-      "releaseBasis": "본편 출시일",
-      "source": "https://www.playstation.com/en-ca/editorial/8-new-things-you-will-be-doing-in-nioh-2/",
-      "kind": "weapon",
-      "weaponTags": [
-        "spear"
-      ],
-      "weaponTagSource": "https://teamninja-studio.com/nioh2/en-us/"
-    },
-    {
-      "id": "nioh-2:axe",
-      "gameId": "nioh-2",
-      "name": "도끼·망치",
-      "aliases": [
-        "Axe",
-        "Hammer",
-        "도끼",
-        "망치",
-        "斧"
-      ],
-      "releaseDate": "2020-03-12",
-      "releaseOrder": 4,
-      "releaseBasis": "본편 출시일",
-      "source": "https://www.playstation.com/en-ca/editorial/8-new-things-you-will-be-doing-in-nioh-2/",
-      "kind": "weapon",
-      "weaponTags": [
-        "axe",
-        "hammer"
-      ],
-      "weaponTagSource": "https://teamninja-studio.com/nioh2/en-us/"
-    },
-    {
-      "id": "nioh-2:kusarigama",
-      "gameId": "nioh-2",
-      "name": "사슬낫",
-      "aliases": [
-        "Kusarigama",
-        "Chain Sickle",
-        "鎖鎌"
-      ],
-      "releaseDate": "2020-03-12",
-      "releaseOrder": 5,
-      "releaseBasis": "본편 출시일",
-      "source": "https://www.playstation.com/en-ca/editorial/8-new-things-you-will-be-doing-in-nioh-2/",
-      "kind": "weapon",
-      "weaponTags": [
-        "whip",
-        "scythe"
-      ],
-      "weaponTagSource": "https://teamninja-studio.com/nioh2/en-us/"
-    },
-    {
-      "id": "nioh-2:odachi",
-      "gameId": "nioh-2",
-      "name": "대태도",
-      "aliases": [
-        "Odachi",
-        "Ōdachi",
-        "大太刀"
-      ],
-      "releaseDate": "2020-03-12",
-      "releaseOrder": 6,
-      "releaseBasis": "본편 출시일",
-      "source": "https://www.playstation.com/en-ca/editorial/8-new-things-you-will-be-doing-in-nioh-2/",
-      "kind": "weapon",
-      "weaponTags": [
-        "greatsword",
-        "katana"
-      ],
-      "weaponTagSource": "https://teamninja-studio.com/nioh2/en-us/"
-    },
-    {
-      "id": "nioh-2:tonfa",
-      "gameId": "nioh-2",
-      "name": "선곤",
-      "aliases": [
-        "Tonfa",
-        "Tonfas",
-        "톤파",
-        "旋棍"
-      ],
-      "releaseDate": "2020-03-12",
-      "releaseOrder": 7,
-      "releaseBasis": "본편 출시일",
-      "source": "https://www.playstation.com/en-ca/editorial/8-new-things-you-will-be-doing-in-nioh-2/",
-      "kind": "weapon",
-      "weaponTags": [
-        "tonfa"
-      ],
-      "weaponTagSource": "https://teamninja-studio.com/nioh2/en-us/"
-    },
-    {
-      "id": "nioh-2:hatchets",
-      "gameId": "nioh-2",
-      "name": "손도끼",
-      "aliases": [
-        "Hatchets",
-        "Hatchet",
-        "쌍도끼",
-        "手斧"
-      ],
-      "releaseDate": "2020-03-12",
-      "releaseOrder": 8,
-      "releaseBasis": "본편 출시일",
-      "source": "https://www.playstation.com/en-ca/editorial/8-new-things-you-will-be-doing-in-nioh-2/",
-      "kind": "weapon",
-      "weaponTags": [
-        "axe"
-      ],
-      "weaponTagSource": "https://teamninja-studio.com/nioh2/en-us/"
-    },
-    {
-      "id": "nioh-2:switchglaive",
-      "gameId": "nioh-2",
-      "name": "언월도",
-      "aliases": [
-        "Switchglaive",
-        "Switch Glaive",
-        "변형낫",
-        "薙刀鎌"
-      ],
-      "releaseDate": "2020-03-12",
-      "releaseOrder": 9,
-      "releaseBasis": "본편 출시일",
-      "source": "https://www.playstation.com/en-ca/editorial/8-new-things-you-will-be-doing-in-nioh-2/",
-      "kind": "weapon",
-      "weaponTags": [
-        "scythe",
-        "spear"
-      ],
-      "weaponTagSource": "https://teamninja-studio.com/nioh2/en-us/"
-    },
-    {
-      "id": "nioh-2:splitstaff",
-      "gameId": "nioh-2",
-      "name": "변형곤",
-      "aliases": [
-        "Splitstaff",
-        "Split Staff",
-        "仕込棍"
-      ],
-      "releaseDate": "2020-07-30",
-      "releaseOrder": 10,
-      "releaseBasis": "무기 추가 DLC 출시일",
-      "source": "https://www.playstation.com/th-th/games/nioh-2/dlc/",
-      "kind": "weapon",
-      "weaponTags": [
-        "staff"
-      ],
-      "weaponTagSource": "https://www.playstation.com/th-th/games/nioh-2/dlc/"
-    },
-    {
-      "id": "nioh-2:fists",
-      "gameId": "nioh-2",
-      "name": "수갑",
-      "aliases": [
-        "Fists",
-        "Clawed Fists",
-        "Fist",
-        "권갑",
-        "手甲"
-      ],
-      "releaseDate": "2020-10-15",
-      "releaseOrder": 11,
-      "releaseBasis": "무기 추가 DLC 출시일",
-      "source": "https://blog.playstation.com/?p=342281",
-      "kind": "weapon",
-      "weaponTags": [
-        "fist"
-      ],
-      "weaponTagSource": "https://blog.playstation.com/?p=342281"
-    },
-    {
       "id": "street-fighter-6:ryu",
       "gameId": "street-fighter-6",
       "name": "류",
@@ -14044,6 +13822,779 @@
       ],
       "weaponTagBasis": "Bow",
       "weaponTagSource": "https://www.hoyoverse.com/ko-kr/news/168375"
+    },
+    {
+      "id": "azur-promilia:starborn",
+      "gameId": "azur-promilia",
+      "name": "성림자",
+      "aliases": [
+        "성림자",
+        "Starborn",
+        "星臨者"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 1
+    },
+    {
+      "id": "azur-promilia:terara",
+      "gameId": "azur-promilia",
+      "name": "테라라",
+      "aliases": [
+        "테라라",
+        "Terara"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 2,
+      "weaponTags": [
+        "spear"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "장병기"
+    },
+    {
+      "id": "azur-promilia:abby",
+      "gameId": "azur-promilia",
+      "name": "아비",
+      "aliases": [
+        "아비",
+        "Abby"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 3,
+      "weaponTags": [
+        "scythe"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "낫"
+    },
+    {
+      "id": "azur-promilia:cathbelle",
+      "gameId": "azur-promilia",
+      "name": "캐시벨",
+      "aliases": [
+        "캐시벨",
+        "Cathbelle"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 4,
+      "weaponTags": [
+        "firearm"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "총"
+    },
+    {
+      "id": "azur-promilia:pengpeng",
+      "gameId": "azur-promilia",
+      "name": "펭펭",
+      "aliases": [
+        "펭펭",
+        "Pengpeng"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 5,
+      "weaponTags": [
+        "bow"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "활"
+    },
+    {
+      "id": "azur-promilia:luruka",
+      "gameId": "azur-promilia",
+      "name": "루루카",
+      "aliases": [
+        "루루카",
+        "Luruka"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 6,
+      "weaponTags": [
+        "scythe"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "낫"
+    },
+    {
+      "id": "azur-promilia:symphoria",
+      "gameId": "azur-promilia",
+      "name": "심포리아",
+      "aliases": [
+        "심포리아",
+        "Symphoria"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 7,
+      "weaponTags": [
+        "bow"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "활"
+    },
+    {
+      "id": "azur-promilia:anais",
+      "gameId": "azur-promilia",
+      "name": "애니스",
+      "aliases": [
+        "애니스",
+        "Anais"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 8,
+      "weaponTags": [
+        "staff"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "스태프"
+    },
+    {
+      "id": "azur-promilia:metsa",
+      "gameId": "azur-promilia",
+      "name": "멧사",
+      "aliases": [
+        "멧사",
+        "Metsa"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 9,
+      "weaponTags": [
+        "scythe"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "낫"
+    },
+    {
+      "id": "azur-promilia:shalle",
+      "gameId": "azur-promilia",
+      "name": "샬레",
+      "aliases": [
+        "샬레",
+        "Shalle"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 10,
+      "weaponTags": [
+        "dual-blades"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "쌍검"
+    },
+    {
+      "id": "azur-promilia:faridah",
+      "gameId": "azur-promilia",
+      "name": "파란타",
+      "aliases": [
+        "파란타",
+        "Faridah"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 11,
+      "weaponTags": [
+        "spear"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "장병기"
+    },
+    {
+      "id": "azur-promilia:morwyn",
+      "gameId": "azur-promilia",
+      "name": "모르윈",
+      "aliases": [
+        "모르윈",
+        "Morwyn"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 12,
+      "weaponTags": [
+        "dual-blades"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "쌍검"
+    },
+    {
+      "id": "azur-promilia:mitty",
+      "gameId": "azur-promilia",
+      "name": "미티",
+      "aliases": [
+        "미티",
+        "Mitty"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 13,
+      "weaponTags": [
+        "bow"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "활"
+    },
+    {
+      "id": "azur-promilia:nono",
+      "gameId": "azur-promilia",
+      "name": "노노",
+      "aliases": [
+        "노노",
+        "Nono",
+        "ノノ"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 14,
+      "weaponTags": [
+        "spear"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "장병기"
+    },
+    {
+      "id": "azur-promilia:ruby",
+      "gameId": "azur-promilia",
+      "name": "루비",
+      "aliases": [
+        "루비",
+        "Ruby"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 15,
+      "weaponTags": [
+        "firearm"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "총"
+    },
+    {
+      "id": "azur-promilia:lily",
+      "gameId": "azur-promilia",
+      "name": "릴리",
+      "aliases": [
+        "릴리",
+        "Lily"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 16,
+      "weaponTags": [
+        "spear"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "장병기"
+    },
+    {
+      "id": "azur-promilia:katalua",
+      "gameId": "azur-promilia",
+      "name": "카타루",
+      "aliases": [
+        "카타루",
+        "Katalua"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 17,
+      "weaponTags": [
+        "spear"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "장병기"
+    },
+    {
+      "id": "azur-promilia:tushan-xiaoyu",
+      "gameId": "azur-promilia",
+      "name": "도산소옥",
+      "aliases": [
+        "도산소옥",
+        "Tushan Xiaoyu",
+        "도산 소옥",
+        "塗山小玉"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 18,
+      "weaponTags": [
+        "dual-blades"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "쌍검"
+    },
+    {
+      "id": "azur-promilia:han-youyou",
+      "gameId": "azur-promilia",
+      "name": "한요요",
+      "aliases": [
+        "한요요",
+        "Han Youyou"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 19,
+      "weaponTags": [
+        "firearm"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "총"
+    },
+    {
+      "id": "azur-promilia:maple",
+      "gameId": "azur-promilia",
+      "name": "메이플",
+      "aliases": [
+        "메이플",
+        "Maple"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 20,
+      "weaponTags": [
+        "staff"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "스태프"
+    },
+    {
+      "id": "azur-promilia:peipei",
+      "gameId": "azur-promilia",
+      "name": "페페",
+      "aliases": [
+        "페페",
+        "Peipei"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 21,
+      "weaponTags": [
+        "fist"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "격투무기"
+    },
+    {
+      "id": "azur-promilia:lan-xiangzi",
+      "gameId": "azur-promilia",
+      "name": "난향자",
+      "aliases": [
+        "난향자",
+        "Lan Xiangzi",
+        "蘭香子"
+      ],
+      "releaseDate": "2026-11-26",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://azurpromilia.wiki.gg/wiki/Character/List",
+      "releaseOrder": 22,
+      "weaponTags": [
+        "dual-blades"
+      ],
+      "weaponTagSource": "https://promi.gg/characters/",
+      "weaponTagBasis": "쌍검"
+    },
+    {
+      "id": "azur-promilia:minamoto-chiyo",
+      "gameId": "azur-promilia",
+      "name": "미나모토 치요",
+      "aliases": [
+        "미나모토 치요",
+        "Minamoto Chiyo",
+        "치요",
+        "Chiyo",
+        "Chiyo Minamoto",
+        "源千代"
+      ],
+      "releaseDate": "2026-12-17",
+      "releaseBasis": "한국 서비스 첫 픽업",
+      "source": "https://www.gamechosun.co.kr/webzine/article/view.php?from=articlelist&no=229183",
+      "releaseOrder": 23,
+      "weaponTags": [
+        "katana",
+        "summon"
+      ],
+      "weaponTagSource": "https://www.gamechosun.co.kr/webzine/article/view.php?from=articlelist&no=229183",
+      "weaponTagBasis": "태도·귀수 소환"
+    },
+    {
+      "id": "silver-palace:detective",
+      "gameId": "silver-palace",
+      "name": "탐정",
+      "aliases": [
+        "탐정",
+        "Detective",
+        "Hugin",
+        "Munin",
+        "후긴",
+        "무닌"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://therealsmaw.com/gameguides/silver-palace/characters/",
+      "releaseOrder": 1,
+      "weaponTags": [
+        "sword",
+        "firearm"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "검·총"
+    },
+    {
+      "id": "silver-palace:cinderella",
+      "gameId": "silver-palace",
+      "name": "신데렐라",
+      "aliases": [
+        "신데렐라",
+        "Cinderella",
+        "애슐리",
+        "Ashley"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=258",
+      "releaseOrder": 2,
+      "weaponTags": [
+        "sword",
+        "firearm"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "화염검·기관총"
+    },
+    {
+      "id": "silver-palace:cynthia-ii",
+      "gameId": "silver-palace",
+      "name": "신시아 2세",
+      "aliases": [
+        "신시아 2세",
+        "Cynthia II",
+        "신시아"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 3,
+      "weaponTags": [
+        "special"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "부메랑 새총"
+    },
+    {
+      "id": "silver-palace:gratia",
+      "gameId": "silver-palace",
+      "name": "그라티아",
+      "aliases": [
+        "그라티아",
+        "Gratia"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 4,
+      "weaponTags": [
+        "greatsword",
+        "shield"
+      ],
+      "weaponTagSource": "https://www.youtube.com/watch?v=wjnuwZ5ypiU",
+      "weaponTagBasis": "대검·방패"
+    },
+    {
+      "id": "silver-palace:rex",
+      "gameId": "silver-palace",
+      "name": "렉스",
+      "aliases": [
+        "렉스",
+        "Rex"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 5,
+      "weaponTags": [
+        "special"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "변형 곤봉·쌍절곤"
+    },
+    {
+      "id": "silver-palace:tinsley",
+      "gameId": "silver-palace",
+      "name": "틴슬리",
+      "aliases": [
+        "틴슬리",
+        "Tinsley"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 6,
+      "weaponTags": [
+        "special"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "건블레이드"
+    },
+    {
+      "id": "silver-palace:morgane",
+      "gameId": "silver-palace",
+      "name": "모르가네",
+      "aliases": [
+        "모르가네",
+        "Morgane"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 7,
+      "weaponTags": [
+        "special"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "전투용 휠체어"
+    },
+    {
+      "id": "silver-palace:firtho",
+      "gameId": "silver-palace",
+      "name": "퍼소",
+      "aliases": [
+        "퍼소",
+        "Firtho"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 8,
+      "weaponTags": [
+        "special"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "톱날·주사기"
+    },
+    {
+      "id": "silver-palace:alf",
+      "gameId": "silver-palace",
+      "name": "알프",
+      "aliases": [
+        "알프",
+        "Alf"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 9,
+      "weaponTags": [
+        "firearm"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "산탄총·화염방사기"
+    },
+    {
+      "id": "silver-palace:lorin",
+      "gameId": "silver-palace",
+      "name": "로른",
+      "aliases": [
+        "로른",
+        "Lorin"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 10,
+      "weaponTags": [
+        "fist"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "전기 권투 장갑"
+    },
+    {
+      "id": "silver-palace:argos",
+      "gameId": "silver-palace",
+      "name": "아르고스",
+      "aliases": [
+        "아르고스",
+        "Argos"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 11,
+      "weaponTags": [
+        "firearm"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "지팡이 총"
+    },
+    {
+      "id": "silver-palace:grimm",
+      "gameId": "silver-palace",
+      "name": "그림",
+      "aliases": [
+        "그림",
+        "Grimm"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 12,
+      "weaponTags": [
+        "firearm"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "카메라·총"
+    },
+    {
+      "id": "silver-palace:bentham",
+      "gameId": "silver-palace",
+      "name": "벤담",
+      "aliases": [
+        "벤담",
+        "Bentham"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 13,
+      "weaponTags": [
+        "whip"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "채찍"
+    },
+    {
+      "id": "silver-palace:captain-kaboom",
+      "gameId": "silver-palace",
+      "name": "덜커덩 팀장",
+      "aliases": [
+        "덜커덩 팀장",
+        "Captain Kaboom",
+        "덜커덩팀장"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 14,
+      "weaponTags": [
+        "special"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "렌치"
+    },
+    {
+      "id": "silver-palace:gucia",
+      "gameId": "silver-palace",
+      "name": "구시아",
+      "aliases": [
+        "구시아",
+        "Gucia"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 15,
+      "weaponTags": [
+        "special"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "랜턴"
+    },
+    {
+      "id": "silver-palace:skink",
+      "gameId": "silver-palace",
+      "name": "블루텅",
+      "aliases": [
+        "블루텅",
+        "Skink"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 16,
+      "weaponTags": [
+        "special"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "발톱형 칼날·다트"
+    },
+    {
+      "id": "silver-palace:cordelia",
+      "gameId": "silver-palace",
+      "name": "코델리아",
+      "aliases": [
+        "코델리아",
+        "Cordelia"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 17,
+      "weaponTags": [
+        "special"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "개조 전기톱"
+    },
+    {
+      "id": "silver-palace:feys",
+      "gameId": "silver-palace",
+      "name": "페시",
+      "aliases": [
+        "페시",
+        "Feys"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 18,
+      "weaponTags": [
+        "firearm",
+        "special"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "총과 칼날이 달린 가방"
+    },
+    {
+      "id": "silver-palace:susan",
+      "gameId": "silver-palace",
+      "name": "수잔",
+      "aliases": [
+        "수잔",
+        "Susan"
+      ],
+      "releaseDate": "2026-12-14",
+      "releaseBasis": "한국 서비스 정식 출시",
+      "source": "https://silverpalace.elementagames.com/ko-kr/newsDetail?id=176",
+      "releaseOrder": 19,
+      "weaponTags": [
+        "bow"
+      ],
+      "weaponTagSource": "https://www.silverpalacemeta.com/guides/weapons",
+      "weaponTagBasis": "기계식 활"
     }
   ]
 }
